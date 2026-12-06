@@ -1,7 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T19:07:26Z",
+  "lastUpdated": "2026-12-06T19:09:43Z",
   "date": "2026-12-06",
   "courtHosts": [
+    {
+      "start": "15:00",
+      "end": "18:00",
+      "host": "Nelson C"
+    },
     {
       "start": "15:00",
       "end": "18:00",
@@ -11,11 +16,6 @@
       "start": "12:30",
       "end": "16:00",
       "host": "Winnie Z"
-    },
-    {
-      "start": "15:00",
-      "end": "18:00",
-      "host": "Nelson C"
     }
   ],
   "courtOverrides": [],
@@ -67,10 +67,10 @@
       "court": "Court 9",
       "holderLabel": "",
       "startTime": "2026-12-06T13:00:00",
-      "endTime": "2026-12-06T14:00:00"
+      "endTime": "2026-12-06T15:00:00"
     },
     {
-      "court": "Court 9",
+      "court": "Court 11",
       "holderLabel": "Chetan M.",
       "startTime": "2026-12-06T14:00:00",
       "endTime": "2026-12-06T15:00:00"
@@ -1350,7 +1350,7 @@
         "Court 2"
       ],
       "playerName": "Mirza H",
-      "checkedIn": false
+      "checkedIn": true
     },
     {
       "eventId": "2302803_highint",
