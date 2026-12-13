@@ -1,12 +1,7 @@
 {
-  "lastUpdated": "2026-12-13T02:38:27Z",
+  "lastUpdated": "2026-12-13T02:40:41Z",
   "date": "2026-12-12",
   "courtHosts": [
-    {
-      "start": "18:00",
-      "end": "22:00",
-      "host": "Neil L"
-    },
     {
       "start": "14:30",
       "end": "18:00",
@@ -26,6 +21,11 @@
       "start": "19:30",
       "end": "22:00",
       "host": "Kirby E"
+    },
+    {
+      "start": "18:00",
+      "end": "22:00",
+      "host": "Neil L"
     }
   ],
   "courtOverrides": [],
@@ -952,18 +952,6 @@
       "checkedIn": true
     },
     {
-      "eventId": 2302800,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-13T11:00:00",
-      "endTime": "2026-12-13T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 7 (Livestreaming)"
-      ],
-      "playerName": "Simon M",
-      "checkedIn": false
-    },
-    {
       "eventId": "2302789_int",
       "title": "Open Play - Intermediate",
       "startTime": "2026-12-12T21:00:00",
@@ -999,19 +987,6 @@
         "Court 12 (Livestreaming)"
       ],
       "playerName": "Stephanie L",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2405545,
-      "title": "IPX Triples Smash",
-      "startTime": "2026-12-13T15:30:00",
-      "endTime": "2026-12-13T18:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 8",
-        "Court 7 (Livestreaming)"
-      ],
-      "playerName": "Jonathan Z",
       "checkedIn": true
     },
     {
@@ -1051,39 +1026,6 @@
         "Court 8"
       ],
       "playerName": "Jarrett W",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2414954,
-      "title": "DUPR Rated Games 3.25+",
-      "startTime": "2026-12-13T15:30:00",
-      "endTime": "2026-12-13T18:00:00",
-      "courts": [
-        "Court 4 (Livestreaming)"
-      ],
-      "playerName": "Francis A",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2414954,
-      "title": "DUPR Rated Games 3.25+",
-      "startTime": "2026-12-13T15:30:00",
-      "endTime": "2026-12-13T18:00:00",
-      "courts": [
-        "Court 4 (Livestreaming)"
-      ],
-      "playerName": "Kris S",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2428907,
-      "title": "DUPR Rated Games 2.75-3.25",
-      "startTime": "2026-12-13T15:30:00",
-      "endTime": "2026-12-13T18:00:00",
-      "courts": [
-        "Court 4 (Livestreaming)"
-      ],
-      "playerName": "Raymond C",
       "checkedIn": false
     },
     {
@@ -1482,6 +1424,31 @@
       "checkedIn": false
     },
     {
+      "eventId": 2302800,
+      "title": "3.25+ Open Play",
+      "startTime": "2026-12-13T11:00:00",
+      "endTime": "2026-12-13T13:00:00",
+      "courts": [
+        "Court 10 (Livestreaming)",
+        "Court 7 (Livestreaming)"
+      ],
+      "playerName": "Simon M",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2405545,
+      "title": "IPX Triples Smash",
+      "startTime": "2026-12-13T15:30:00",
+      "endTime": "2026-12-13T18:00:00",
+      "courts": [
+        "Court 10 (Livestreaming)",
+        "Court 8",
+        "Court 7 (Livestreaming)"
+      ],
+      "playerName": "Jonathan Z",
+      "checkedIn": true
+    },
+    {
       "eventId": "2302803_int",
       "title": "Open Play - Intermediate",
       "startTime": "2026-12-13T13:00:00",
@@ -1839,6 +1806,39 @@
       "courts": [
         "Court 4 (Livestreaming)"
       ],
+      "playerName": "Francis A",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2414954,
+      "title": "DUPR Rated Games 3.25+",
+      "startTime": "2026-12-13T15:30:00",
+      "endTime": "2026-12-13T18:00:00",
+      "courts": [
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Kris S",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2428907,
+      "title": "DUPR Rated Games 2.75-3.25",
+      "startTime": "2026-12-13T15:30:00",
+      "endTime": "2026-12-13T18:00:00",
+      "courts": [
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Raymond C",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2414954,
+      "title": "DUPR Rated Games 3.25+",
+      "startTime": "2026-12-13T15:30:00",
+      "endTime": "2026-12-13T18:00:00",
+      "courts": [
+        "Court 4 (Livestreaming)"
+      ],
       "playerName": "Peter B",
       "checkedIn": true
     },
@@ -1940,6 +1940,17 @@
       "checkedIn": true
     },
     {
+      "eventId": "2368532_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-13T15:30:00",
+      "endTime": "2026-12-13T18:00:00",
+      "courts": [
+        "Court 6"
+      ],
+      "playerName": "George D",
+      "checkedIn": false
+    },
+    {
       "eventId": "2302789_int",
       "title": "Open Play - Intermediate",
       "startTime": "2026-12-12T21:00:00",
@@ -1978,14 +1989,14 @@
       "checkedIn": true
     },
     {
-      "eventId": "2368532_highint",
-      "title": "Open Play - High Intermediate",
+      "eventId": "2368532_advbeg",
+      "title": "Open Play - Advanced Beginner",
       "startTime": "2026-12-13T15:30:00",
       "endTime": "2026-12-13T18:00:00",
       "courts": [
-        "Court 6"
+        "Court 1 (Livestreaming)"
       ],
-      "playerName": "George D",
+      "playerName": "Liya K",
       "checkedIn": false
     },
     {
@@ -2414,17 +2425,6 @@
         "Court 7 (Livestreaming)"
       ],
       "playerName": "Jerald N",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2368532_advbeg",
-      "title": "Open Play - Advanced Beginner",
-      "startTime": "2026-12-13T15:30:00",
-      "endTime": "2026-12-13T18:00:00",
-      "courts": [
-        "Court 1 (Livestreaming)"
-      ],
-      "playerName": "Liya K",
       "checkedIn": false
     },
     {
