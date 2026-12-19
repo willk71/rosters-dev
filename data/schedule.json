@@ -1,10 +1,16 @@
 {
-  "lastUpdated": "2026-12-19T19:27:44Z",
+  "lastUpdated": "2026-12-19T22:26:25Z",
   "date": "2026-12-19",
   "courtHosts": [],
   "courtOverrides": [],
   "adHocSessions": [],
   "reservations": [
+    {
+      "court": "Court 3",
+      "holderLabel": "Eric N.",
+      "startTime": "2026-12-20T17:00:00",
+      "endTime": "2026-12-20T18:00:00"
+    },
     {
       "court": "Court 2",
       "holderLabel": "",
@@ -12,10 +18,28 @@
       "endTime": "2026-12-19T13:00:00"
     },
     {
+      "court": "Court 6",
+      "holderLabel": "Eric N.",
+      "startTime": "2026-12-20T17:00:00",
+      "endTime": "2026-12-20T18:00:00"
+    },
+    {
+      "court": "Court 3",
+      "holderLabel": "",
+      "startTime": "2026-12-20T15:00:00",
+      "endTime": "2026-12-20T16:00:00"
+    },
+    {
       "court": "Court 9",
       "holderLabel": "",
       "startTime": "2026-12-19T14:00:00",
       "endTime": "2026-12-19T15:00:00"
+    },
+    {
+      "court": "Court 6",
+      "holderLabel": "",
+      "startTime": "2026-12-20T15:00:00",
+      "endTime": "2026-12-20T17:00:00"
     },
     {
       "court": "Court 6",
@@ -40,6 +64,12 @@
       "holderLabel": "Wayne S.",
       "startTime": "2026-12-19T09:00:00",
       "endTime": "2026-12-19T11:00:00"
+    },
+    {
+      "court": "Court 9",
+      "holderLabel": "Jean O.",
+      "startTime": "2026-12-20T15:00:00",
+      "endTime": "2026-12-20T17:00:00"
     },
     {
       "court": "Court 4 (Livestreaming)",
@@ -88,283 +118,32 @@
       "holderLabel": "",
       "startTime": "2026-12-19T19:00:00",
       "endTime": "2026-12-19T21:00:00"
+    },
+    {
+      "court": "Court 3",
+      "holderLabel": "",
+      "startTime": "2026-12-20T16:00:00",
+      "endTime": "2026-12-20T17:00:00"
+    },
+    {
+      "court": "Court 8",
+      "holderLabel": "",
+      "startTime": "2026-12-20T16:00:00",
+      "endTime": "2026-12-20T17:00:00"
     }
   ],
   "events": [
     {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
+      "eventId": "2302783_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
       "courts": [
+        "Court 7 (Livestreaming)",
         "Court 10 (Livestreaming)",
-        "Court 11",
         "Court 8"
       ],
-      "playerName": "Mark E",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Dan H",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Isaac L",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Nilas J",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Tiberiu G",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Matthew T",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Chris L",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Karl H",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Weisberg T",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Thien N",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Johnny H",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Kristen C",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302780,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Will P",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302781,
-      "title": "4.0+ Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 12 (Livestreaming)"
-      ],
-      "playerName": "Rui H",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302781,
-      "title": "4.0+ Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 12 (Livestreaming)"
-      ],
-      "playerName": "Evan M",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302781,
-      "title": "4.0+ Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 12 (Livestreaming)"
-      ],
-      "playerName": "GHULAM M",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Rohan K",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302780,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Pablo R",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302780,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Val T",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Adam S",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Peter F",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302780,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Nathanael H",
+      "playerName": "Delbert R",
       "checkedIn": true
     },
     {
@@ -381,53 +160,15 @@
       "checkedIn": true
     },
     {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
+      "eventId": "2302783_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
       "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
+        "Court 1 (Livestreaming)",
+        "Court 5"
       ],
-      "playerName": "Christina N",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302780,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Curtis H",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Anthony K",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302780,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Harris B",
+      "playerName": "Rose P",
       "checkedIn": true
     },
     {
@@ -455,67 +196,6 @@
       "checkedIn": true
     },
     {
-      "eventId": "2302783_adv",
-      "title": "Open Play - Advanced",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 12 (Livestreaming)"
-      ],
-      "playerName": "Phillip T",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302783_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 1 (Livestreaming)",
-        "Court 5"
-      ],
-      "playerName": "Lei L",
-      "checkedIn": true
-    },
-    {
-      "eventId": "2302783_adv",
-      "title": "Open Play - Advanced",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 12 (Livestreaming)"
-      ],
-      "playerName": "Michael C",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302783_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 1 (Livestreaming)",
-        "Court 5"
-      ],
-      "playerName": "Kevin J",
-      "checkedIn": true
-    },
-    {
-      "eventId": "2302785_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T16:00:00",
-      "endTime": "2026-12-19T18:30:00",
-      "courts": [
-        "Court 2",
-        "Court 4 (Livestreaming)",
-        "Court 7 (Livestreaming)",
-        "Court 1 (Livestreaming)",
-        "Court 5"
-      ],
-      "playerName": "Jordi F",
-      "checkedIn": true
-    },
-    {
       "eventId": "2302783_highint",
       "title": "Open Play - High Intermediate",
       "startTime": "2026-12-19T13:00:00",
@@ -526,34 +206,6 @@
         "Court 8"
       ],
       "playerName": "Chris L",
-      "checkedIn": true
-    },
-    {
-      "eventId": "2302785_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T16:00:00",
-      "endTime": "2026-12-19T18:30:00",
-      "courts": [
-        "Court 2",
-        "Court 4 (Livestreaming)",
-        "Court 7 (Livestreaming)",
-        "Court 1 (Livestreaming)",
-        "Court 5"
-      ],
-      "playerName": "Victor B",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302783_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)",
-        "Court 8"
-      ],
-      "playerName": "Delbert R",
       "checkedIn": true
     },
     {
@@ -592,20 +244,106 @@
         "Court 10 (Livestreaming)",
         "Court 8"
       ],
-      "playerName": "Sandi H",
+      "playerName": "Dan H",
       "checkedIn": true
     },
     {
-      "eventId": "2302787_highint",
+      "eventId": "2302783_highint",
       "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
       "courts": [
-        "Court 12 (Livestreaming)",
-        "Court 10 (Livestreaming)"
+        "Court 7 (Livestreaming)",
+        "Court 10 (Livestreaming)",
+        "Court 8"
       ],
-      "playerName": "Eric T",
+      "playerName": "Thien N",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302783_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 10 (Livestreaming)",
+        "Court 8"
+      ],
+      "playerName": "Koko S",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302783_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 10 (Livestreaming)",
+        "Court 8"
+      ],
+      "playerName": "Isaac L",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302783_adv",
+      "title": "Open Play - Advanced",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
+      "courts": [
+        "Court 12 (Livestreaming)"
+      ],
+      "playerName": "Phillip T",
       "checkedIn": false
+    },
+    {
+      "eventId": "2302783_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
+      "courts": [
+        "Court 1 (Livestreaming)",
+        "Court 5"
+      ],
+      "playerName": "Lei L",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302783_adv",
+      "title": "Open Play - Advanced",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
+      "courts": [
+        "Court 12 (Livestreaming)"
+      ],
+      "playerName": "Michael C",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302783_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
+      "courts": [
+        "Court 1 (Livestreaming)",
+        "Court 5"
+      ],
+      "playerName": "Kevin J",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302783_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 10 (Livestreaming)",
+        "Court 8"
+      ],
+      "playerName": "Sandi H",
+      "checkedIn": true
     },
     {
       "eventId": "2302783_adv",
@@ -679,19 +417,6 @@
         "Court 5"
       ],
       "playerName": "Vincent L",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302783_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)",
-        "Court 8"
-      ],
-      "playerName": "Dan H",
       "checkedIn": true
     },
     {
@@ -730,71 +455,7 @@
         "Court 10 (Livestreaming)",
         "Court 8"
       ],
-      "playerName": "Thien N",
-      "checkedIn": true
-    },
-    {
-      "eventId": "2302783_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)",
-        "Court 8"
-      ],
       "playerName": "Andres F",
-      "checkedIn": true
-    },
-    {
-      "eventId": "2302783_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)",
-        "Court 8"
-      ],
-      "playerName": "Koko S",
-      "checkedIn": true
-    },
-    {
-      "eventId": "2302783_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)",
-        "Court 8"
-      ],
-      "playerName": "Isaac L",
-      "checkedIn": true
-    },
-    {
-      "eventId": "2302783_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)",
-        "Court 8"
-      ],
-      "playerName": "Nikki M",
-      "checkedIn": true
-    },
-    {
-      "eventId": "2302783_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T16:00:00",
-      "courts": [
-        "Court 1 (Livestreaming)",
-        "Court 5"
-      ],
-      "playerName": "Rose P",
       "checkedIn": true
     },
     {
@@ -823,6 +484,390 @@
       "checkedIn": true
     },
     {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Matthew K",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Andrew C",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302785_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:30:00",
+      "courts": [
+        "Court 2",
+        "Court 4 (Livestreaming)",
+        "Court 1 (Livestreaming)",
+        "Court 5"
+      ],
+      "playerName": "Alice Y",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302785_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:30:00",
+      "courts": [
+        "Court 8",
+        "Court 7 (Livestreaming)"
+      ],
+      "playerName": "Michael C",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302785_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:30:00",
+      "courts": [
+        "Court 2",
+        "Court 4 (Livestreaming)",
+        "Court 1 (Livestreaming)",
+        "Court 5"
+      ],
+      "playerName": "Jordi F",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302785_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:30:00",
+      "courts": [
+        "Court 8",
+        "Court 7 (Livestreaming)"
+      ],
+      "playerName": "Jeffrey L",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Louie T",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302785_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:30:00",
+      "courts": [
+        "Court 2",
+        "Court 4 (Livestreaming)",
+        "Court 1 (Livestreaming)",
+        "Court 5"
+      ],
+      "playerName": "Victor B",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Eric T",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Kenny T",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "YuYi H",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Cesar G",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302785_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:30:00",
+      "courts": [
+        "Court 8",
+        "Court 7 (Livestreaming)"
+      ],
+      "playerName": "Jonathan Z",
+      "checkedIn": true
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Jonathan Z",
+      "checkedIn": true
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Marvin M",
+      "checkedIn": true
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Connor F",
+      "checkedIn": true
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Will L",
+      "checkedIn": true
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Leslie A",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302783_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T16:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 10 (Livestreaming)",
+        "Court 8"
+      ],
+      "playerName": "Nikki M",
+      "checkedIn": true
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Diego R",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Judy C",
+      "checkedIn": true
+    },
+    {
+      "eventId": 2380226,
+      "title": "Birthday Party",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:00:00",
+      "courts": [
+        "Court 10 (Livestreaming)",
+        "Court 12 (Livestreaming)"
+      ],
+      "playerName": "Marlon M",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Toni T",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Gina M",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Eric H",
+      "checkedIn": true
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Jack L",
+      "checkedIn": true
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "George H",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Rachel F",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2339767,
+      "title": "IPX Drills & Play League",
+      "startTime": "2026-12-19T13:00:00",
+      "endTime": "2026-12-19T15:30:00",
+      "courts": [
+        "Court 2",
+        "Court 3",
+        "Court 6"
+      ],
+      "playerName": "Jasper L",
+      "checkedIn": true
+    },
+    {
       "eventId": "2302783_int",
       "title": "Open Play - Intermediate",
       "startTime": "2026-12-19T13:00:00",
@@ -847,18 +892,6 @@
       "checkedIn": true
     },
     {
-      "eventId": "2302787_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 12 (Livestreaming)",
-        "Court 10 (Livestreaming)"
-      ],
-      "playerName": "Matthew K",
-      "checkedIn": false
-    },
-    {
       "eventId": 2339767,
       "title": "IPX Drills & Play League",
       "startTime": "2026-12-19T13:00:00",
@@ -868,8 +901,8 @@
         "Court 3",
         "Court 6"
       ],
-      "playerName": "andrew c",
-      "checkedIn": true
+      "playerName": "Nicole H",
+      "checkedIn": false
     },
     {
       "eventId": 2302795,
@@ -882,6 +915,81 @@
         "Court 10 (Livestreaming)"
       ],
       "playerName": "Steven A",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Sideman W",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Sandy W",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Hansen L",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Timothy L",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Joycelyn X",
       "checkedIn": false
     },
     {
@@ -932,13 +1040,41 @@
       "checkedIn": true
     },
     {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Pavel M",
+      "checkedIn": false
+    },
+    {
       "eventId": "2302789_int",
       "title": "Open Play - Intermediate",
       "startTime": "2026-12-19T21:00:00",
       "endTime": "2026-12-19T23:59:00",
       "courts": [
         "Court 8",
-        "Court 10 (Livestreaming)",
+        "Court 5",
+        "Court 7 (Livestreaming)",
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Sharon C",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302789_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T21:00:00",
+      "endTime": "2026-12-19T23:59:00",
+      "courts": [
+        "Court 8",
         "Court 5",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)"
@@ -959,15 +1095,32 @@
       "checkedIn": true
     },
     {
-      "eventId": 2308933,
-      "title": "Drilling Workshop w/ Coach Wally (3.5+)",
-      "startTime": "2026-12-19T14:00:00",
-      "endTime": "2026-12-19T15:00:00",
+      "eventId": "2302789_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T21:00:00",
+      "endTime": "2026-12-19T23:59:00",
       "courts": [
+        "Court 8",
+        "Court 5",
+        "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)"
       ],
-      "playerName": "Jordi F",
+      "playerName": "Matthew T",
       "checkedIn": true
+    },
+    {
+      "eventId": "2302805_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-20T18:00:00",
+      "endTime": "2026-12-20T20:30:00",
+      "courts": [
+        "Court 10 (Livestreaming)",
+        "Court 8",
+        "Court 7 (Livestreaming)",
+        "Court 12 (Livestreaming)"
+      ],
+      "playerName": "jackie s",
+      "checkedIn": false
     },
     {
       "eventId": 2302801,
@@ -979,18 +1132,6 @@
         "Court 12 (Livestreaming)"
       ],
       "playerName": "Jimmy J",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302787_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 12 (Livestreaming)",
-        "Court 10 (Livestreaming)"
-      ],
-      "playerName": "Louie T",
       "checkedIn": false
     },
     {
@@ -1019,17 +1160,6 @@
       "checkedIn": false
     },
     {
-      "eventId": 2308933,
-      "title": "Drilling Workshop w/ Coach Wally (3.5+)",
-      "startTime": "2026-12-19T14:00:00",
-      "endTime": "2026-12-19T15:00:00",
-      "courts": [
-        "Court 4 (Livestreaming)"
-      ],
-      "playerName": "Marcelo G",
-      "checkedIn": true
-    },
-    {
       "eventId": 2302801,
       "title": "4.0+ Open Play",
       "startTime": "2026-12-20T11:00:00",
@@ -1048,7 +1178,6 @@
       "endTime": "2026-12-19T23:59:00",
       "courts": [
         "Court 8",
-        "Court 10 (Livestreaming)",
         "Court 5",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)"
@@ -1063,7 +1192,6 @@
       "endTime": "2026-12-19T23:59:00",
       "courts": [
         "Court 8",
-        "Court 10 (Livestreaming)",
         "Court 5",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)"
@@ -1085,13 +1213,39 @@
       "checkedIn": false
     },
     {
+      "eventId": "2302803_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-20T13:00:00",
+      "endTime": "2026-12-20T15:30:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 4 (Livestreaming)",
+        "Court 5",
+        "Court 1 (Livestreaming)",
+        "Court 2"
+      ],
+      "playerName": "Emily C",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302789_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T21:00:00",
+      "endTime": "2026-12-19T23:59:00",
+      "courts": [
+        "Court 12 (Livestreaming)",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Dylan S",
+      "checkedIn": false
+    },
+    {
       "eventId": "2302789_int",
       "title": "Open Play - Intermediate",
       "startTime": "2026-12-19T21:00:00",
       "endTime": "2026-12-19T23:59:00",
       "courts": [
         "Court 8",
-        "Court 10 (Livestreaming)",
         "Court 5",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)"
@@ -1113,19 +1267,6 @@
       "checkedIn": true
     },
     {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Kenny T",
-      "checkedIn": true
-    },
-    {
       "eventId": "2302789_advbeg",
       "title": "Open Play - Advanced Beginner",
       "startTime": "2026-12-19T21:00:00",
@@ -1138,16 +1279,17 @@
       "checkedIn": true
     },
     {
-      "eventId": "2302787_highint",
+      "eventId": "2302803_highint",
       "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
+      "startTime": "2026-12-20T13:00:00",
+      "endTime": "2026-12-20T15:30:00",
       "courts": [
+        "Court 8",
         "Court 12 (Livestreaming)",
         "Court 10 (Livestreaming)"
       ],
-      "playerName": "YuYi H",
-      "checkedIn": false
+      "playerName": "Steve L",
+      "checkedIn": true
     },
     {
       "eventId": 2302800,
@@ -1172,6 +1314,21 @@
         "Court 12 (Livestreaming)"
       ],
       "playerName": "Richard D",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Andrew l",
       "checkedIn": false
     },
     {
@@ -1200,16 +1357,30 @@
       "checkedIn": true
     },
     {
-      "eventId": 2302797,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-20T11:00:00",
-      "endTime": "2026-12-20T13:00:00",
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
       "courts": [
-        "Court 2",
-        "Court 1 (Livestreaming)"
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
       ],
-      "playerName": "Jonathan A",
-      "checkedIn": true
+      "playerName": "Aaron K",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Peter B",
+      "checkedIn": false
     },
     {
       "eventId": 2302800,
@@ -1264,6 +1435,32 @@
       "checkedIn": false
     },
     {
+      "eventId": "2302803_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-20T13:00:00",
+      "endTime": "2026-12-20T15:30:00",
+      "courts": [
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Patrick T",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302803_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-20T13:00:00",
+      "endTime": "2026-12-20T15:30:00",
+      "courts": [
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Thien N",
+      "checkedIn": true
+    },
+    {
       "eventId": 2302795,
       "title": "3.25+ Open Play",
       "startTime": "2026-12-20T09:00:00",
@@ -1290,59 +1487,6 @@
       "checkedIn": true
     },
     {
-      "eventId": "2302787_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
-        "Court 8",
-        "Court 5"
-      ],
-      "playerName": "Cesar G",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Jonathan Z",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Marvin M",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Connor F",
-      "checkedIn": false
-    },
-    {
       "eventId": 2302799,
       "title": "Advanced Beginner Open Play",
       "startTime": "2026-12-20T11:00:00",
@@ -1352,19 +1496,6 @@
       ],
       "playerName": "Emily M",
       "checkedIn": false
-    },
-    {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Will L",
-      "checkedIn": true
     },
     {
       "eventId": 2302800,
@@ -1378,19 +1509,6 @@
       ],
       "playerName": "Will L",
       "checkedIn": true
-    },
-    {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Leslie A",
-      "checkedIn": false
     },
     {
       "eventId": 2302797,
@@ -1442,41 +1560,18 @@
       "checkedIn": true
     },
     {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
+      "eventId": "2302803_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-20T13:00:00",
+      "endTime": "2026-12-20T15:30:00",
       "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
+        "Court 7 (Livestreaming)",
+        "Court 4 (Livestreaming)",
+        "Court 5",
+        "Court 1 (Livestreaming)",
+        "Court 2"
       ],
-      "playerName": "Diego R",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Judy C",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2380226,
-      "title": "Birthday Party",
-      "startTime": "2026-12-19T16:00:00",
-      "endTime": "2026-12-19T18:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 12 (Livestreaming)"
-      ],
-      "playerName": "Marlon M",
+      "playerName": "Winnie Z",
       "checkedIn": false
     },
     {
@@ -1493,32 +1588,6 @@
       "checkedIn": false
     },
     {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Gina M",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Eric H",
-      "checkedIn": false
-    },
-    {
       "eventId": 2302799,
       "title": "Advanced Beginner Open Play",
       "startTime": "2026-12-20T11:00:00",
@@ -1530,53 +1599,28 @@
       "checkedIn": false
     },
     {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
+      "eventId": 2302797,
+      "title": "3.5-4.0 Gated Open Play",
+      "startTime": "2026-12-20T11:00:00",
+      "endTime": "2026-12-20T13:00:00",
       "courts": [
         "Court 2",
-        "Court 3",
-        "Court 6"
+        "Court 1 (Livestreaming)"
       ],
-      "playerName": "Jack L",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "George H",
+      "playerName": "Juan S",
       "checkedIn": false
     },
     {
-      "eventId": 2308933,
-      "title": "Drilling Workshop w/ Coach Wally (3.5+)",
-      "startTime": "2026-12-19T14:00:00",
-      "endTime": "2026-12-19T15:00:00",
+      "eventId": "2302803_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-20T13:00:00",
+      "endTime": "2026-12-20T15:30:00",
       "courts": [
-        "Court 4 (Livestreaming)"
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 10 (Livestreaming)"
       ],
-      "playerName": "Kunal M",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Rachel F",
+      "playerName": "Juan S",
       "checkedIn": false
     },
     {
@@ -1586,7 +1630,6 @@
       "endTime": "2026-12-19T23:59:00",
       "courts": [
         "Court 8",
-        "Court 10 (Livestreaming)",
         "Court 5",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)"
@@ -1595,25 +1638,13 @@
       "checkedIn": false
     },
     {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
-      "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Jasper L",
-      "checkedIn": true
-    },
-    {
       "eventId": "2302789_highint",
       "title": "Open Play - High Intermediate",
       "startTime": "2026-12-19T21:00:00",
       "endTime": "2026-12-19T23:59:00",
       "courts": [
-        "Court 12 (Livestreaming)"
+        "Court 12 (Livestreaming)",
+        "Court 10 (Livestreaming)"
       ],
       "playerName": "Jarrett W",
       "checkedIn": false
@@ -1625,7 +1656,6 @@
       "endTime": "2026-12-19T23:59:00",
       "courts": [
         "Court 8",
-        "Court 10 (Livestreaming)",
         "Court 5",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)"
@@ -1634,16 +1664,18 @@
       "checkedIn": false
     },
     {
-      "eventId": 2339767,
-      "title": "IPX Drills & Play League",
-      "startTime": "2026-12-19T13:00:00",
-      "endTime": "2026-12-19T15:30:00",
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
       "courts": [
-        "Court 2",
-        "Court 3",
-        "Court 6"
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
       ],
-      "playerName": "Nicole H",
+      "playerName": "Jasha B",
       "checkedIn": false
     },
     {
@@ -1669,19 +1701,6 @@
       "checkedIn": true
     },
     {
-      "eventId": "2302805_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-20T18:00:00",
-      "endTime": "2026-12-20T20:30:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 8",
-        "Court 12 (Livestreaming)"
-      ],
-      "playerName": "jackie s",
-      "checkedIn": false
-    },
-    {
       "eventId": 2414954,
       "title": "DUPR Rated Games 3.25+",
       "startTime": "2026-12-20T13:00:00",
@@ -1704,22 +1723,6 @@
       "checkedIn": false
     },
     {
-      "eventId": "2302803_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-20T13:00:00",
-      "endTime": "2026-12-20T15:30:00",
-      "courts": [
-        "Court 8",
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
-        "Court 5",
-        "Court 1 (Livestreaming)",
-        "Court 2"
-      ],
-      "playerName": "Emily C",
-      "checkedIn": false
-    },
-    {
       "eventId": "2302805_int",
       "title": "Open Play - Intermediate",
       "startTime": "2026-12-20T18:00:00",
@@ -1727,33 +1730,11 @@
       "courts": [
         "Court 10 (Livestreaming)",
         "Court 8",
+        "Court 7 (Livestreaming)",
         "Court 12 (Livestreaming)"
       ],
       "playerName": "Jeff H",
       "checkedIn": false
-    },
-    {
-      "eventId": "2302803_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-20T13:00:00",
-      "endTime": "2026-12-20T15:30:00",
-      "courts": [
-        "Court 12 (Livestreaming)",
-        "Court 10 (Livestreaming)"
-      ],
-      "playerName": "Steve L",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2428907,
-      "title": "DUPR Rated Games 2.75-3.25",
-      "startTime": "2026-12-20T13:00:00",
-      "endTime": "2026-12-20T15:00:00",
-      "courts": [
-        "Court 3"
-      ],
-      "playerName": "Kris S",
-      "checkedIn": true
     },
     {
       "eventId": 2414954,
@@ -1767,51 +1748,12 @@
       "checkedIn": false
     },
     {
-      "eventId": "2302803_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-20T13:00:00",
-      "endTime": "2026-12-20T15:30:00",
-      "courts": [
-        "Court 12 (Livestreaming)",
-        "Court 10 (Livestreaming)"
-      ],
-      "playerName": "Patrick T",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2428907,
-      "title": "DUPR Rated Games 2.75-3.25",
-      "startTime": "2026-12-20T13:00:00",
-      "endTime": "2026-12-20T15:00:00",
-      "courts": [
-        "Court 3"
-      ],
-      "playerName": "Thien N",
-      "checkedIn": true
-    },
-    {
       "eventId": 2456871,
       "title": "Drilling Workshop w/ Coach Wally",
       "startTime": "2026-12-20T11:00:00",
       "endTime": "2026-12-20T12:00:00",
       "courts": [
         "Court 6"
-      ],
-      "playerName": "Winnie Z",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302803_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-20T13:00:00",
-      "endTime": "2026-12-20T15:30:00",
-      "courts": [
-        "Court 8",
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
-        "Court 5",
-        "Court 1 (Livestreaming)",
-        "Court 2"
       ],
       "playerName": "Winnie Z",
       "checkedIn": false
@@ -1830,31 +1772,6 @@
       ],
       "playerName": "Winnie Z",
       "checkedIn": false
-    },
-    {
-      "eventId": 2302777,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 11",
-        "Court 8"
-      ],
-      "playerName": "Dan F",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2302780,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-19T11:00:00",
-      "endTime": "2026-12-19T13:00:00",
-      "courts": [
-        "Court 3",
-        "Court 6"
-      ],
-      "playerName": "Matthew G",
-      "checkedIn": true
     },
     {
       "eventId": "2302783_highint",
@@ -1879,6 +1796,20 @@
         "Court 5"
       ],
       "playerName": "Josh B",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302785_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:30:00",
+      "courts": [
+        "Court 2",
+        "Court 4 (Livestreaming)",
+        "Court 1 (Livestreaming)",
+        "Court 5"
+      ],
+      "playerName": "Elizabeth M",
       "checkedIn": true
     },
     {
@@ -1907,117 +1838,6 @@
       "checkedIn": true
     },
     {
-      "eventId": "2302785_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T16:00:00",
-      "endTime": "2026-12-19T18:30:00",
-      "courts": [
-        "Court 2",
-        "Court 4 (Livestreaming)",
-        "Court 7 (Livestreaming)",
-        "Court 1 (Livestreaming)",
-        "Court 5"
-      ],
-      "playerName": "Elizabeth M",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302787_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
-        "Court 8",
-        "Court 5"
-      ],
-      "playerName": "Anthony A",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302787_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
-        "Court 8",
-        "Court 5"
-      ],
-      "playerName": "Sophia E",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302787_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
-        "Court 8",
-        "Court 5"
-      ],
-      "playerName": "Brandon H",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302787_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
-        "Court 8",
-        "Court 5"
-      ],
-      "playerName": "Trevor Y",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302785_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T16:00:00",
-      "endTime": "2026-12-19T18:30:00",
-      "courts": [
-        "Court 2",
-        "Court 4 (Livestreaming)",
-        "Court 7 (Livestreaming)",
-        "Court 1 (Livestreaming)",
-        "Court 5"
-      ],
-      "playerName": "Souleymane K",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302785_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T16:00:00",
-      "endTime": "2026-12-19T18:30:00",
-      "courts": [
-        "Court 8"
-      ],
-      "playerName": "Yan W",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302787_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
-        "Court 8",
-        "Court 5"
-      ],
-      "playerName": "Riley J",
-      "checkedIn": false
-    },
-    {
       "eventId": "2302783_int",
       "title": "Open Play - Intermediate",
       "startTime": "2026-12-19T13:00:00",
@@ -2030,6 +1850,113 @@
       "checkedIn": true
     },
     {
+      "eventId": "2302785_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:30:00",
+      "courts": [
+        "Court 2",
+        "Court 4 (Livestreaming)",
+        "Court 1 (Livestreaming)",
+        "Court 5"
+      ],
+      "playerName": "Souleymane K",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302785_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:30:00",
+      "courts": [
+        "Court 8",
+        "Court 7 (Livestreaming)"
+      ],
+      "playerName": "Yan W",
+      "checkedIn": true
+    },
+    {
+      "eventId": "2302787_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Steve K",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Logan K",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Liah K",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Darren Y",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302785_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T16:00:00",
+      "endTime": "2026-12-19T18:30:00",
+      "courts": [
+        "Court 2",
+        "Court 4 (Livestreaming)",
+        "Court 1 (Livestreaming)",
+        "Court 5"
+      ],
+      "playerName": "John K",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Dennis M",
+      "checkedIn": false
+    },
+    {
       "eventId": 2339767,
       "title": "IPX Drills & Play League",
       "startTime": "2026-12-19T13:00:00",
@@ -2040,17 +1967,6 @@
         "Court 6"
       ],
       "playerName": "Victoria Y",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2308933,
-      "title": "Drilling Workshop w/ Coach Wally (3.5+)",
-      "startTime": "2026-12-19T14:00:00",
-      "endTime": "2026-12-19T15:00:00",
-      "courts": [
-        "Court 4 (Livestreaming)"
-      ],
-      "playerName": "Aashir M",
       "checkedIn": true
     },
     {
@@ -2084,7 +2000,6 @@
       "endTime": "2026-12-19T23:59:00",
       "courts": [
         "Court 8",
-        "Court 10 (Livestreaming)",
         "Court 5",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)"
@@ -2105,49 +2020,6 @@
       "checkedIn": false
     },
     {
-      "eventId": "2302787_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
-        "Court 8",
-        "Court 5"
-      ],
-      "playerName": "Abigail U",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302787_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
-        "Court 8",
-        "Court 5"
-      ],
-      "playerName": "Melissa J",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302789_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T21:00:00",
-      "endTime": "2026-12-19T23:59:00",
-      "courts": [
-        "Court 8",
-        "Court 10 (Livestreaming)",
-        "Court 5",
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)"
-      ],
-      "playerName": "Anna Y",
-      "checkedIn": false
-    },
-    {
       "eventId": 2302795,
       "title": "3.25+ Open Play",
       "startTime": "2026-12-20T09:00:00",
@@ -2161,55 +2033,55 @@
       "checkedIn": false
     },
     {
-      "eventId": "2302787_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
+      "eventId": 2302795,
+      "title": "3.25+ Open Play",
+      "startTime": "2026-12-20T09:00:00",
+      "endTime": "2026-12-20T11:00:00",
       "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
         "Court 8",
-        "Court 5"
-      ],
-      "playerName": "Steve K",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302787_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
-      "courts": [
-        "Court 12 (Livestreaming)",
+        "Court 7 (Livestreaming)",
         "Court 10 (Livestreaming)"
       ],
-      "playerName": "Logan K",
+      "playerName": "Dan C",
       "checkedIn": false
     },
     {
-      "eventId": "2302787_highint",
-      "title": "Open Play - High Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
+      "eventId": 2302795,
+      "title": "3.25+ Open Play",
+      "startTime": "2026-12-20T09:00:00",
+      "endTime": "2026-12-20T11:00:00",
       "courts": [
-        "Court 12 (Livestreaming)",
+        "Court 8",
+        "Court 7 (Livestreaming)",
         "Court 10 (Livestreaming)"
       ],
-      "playerName": "Liah K",
+      "playerName": "Hannah S",
       "checkedIn": false
     },
     {
-      "eventId": "2302787_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-19T18:30:00",
-      "endTime": "2026-12-19T21:00:00",
+      "eventId": 2302795,
+      "title": "3.25+ Open Play",
+      "startTime": "2026-12-20T09:00:00",
+      "endTime": "2026-12-20T11:00:00",
       "courts": [
-        "Court 7 (Livestreaming)",
-        "Court 4 (Livestreaming)",
         "Court 8",
-        "Court 5"
+        "Court 7 (Livestreaming)",
+        "Court 10 (Livestreaming)"
       ],
-      "playerName": "Darren Y",
+      "playerName": "Chayla A",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2302795,
+      "title": "3.25+ Open Play",
+      "startTime": "2026-12-20T09:00:00",
+      "endTime": "2026-12-20T11:00:00",
+      "courts": [
+        "Court 8",
+        "Court 7 (Livestreaming)",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Camilo J",
       "checkedIn": false
     },
     {
@@ -2219,12 +2091,80 @@
       "endTime": "2026-12-19T23:59:00",
       "courts": [
         "Court 8",
-        "Court 10 (Livestreaming)",
         "Court 5",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)"
       ],
       "playerName": "Yuwei W",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302789_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T21:00:00",
+      "endTime": "2026-12-19T23:59:00",
+      "courts": [
+        "Court 8",
+        "Court 5",
+        "Court 7 (Livestreaming)",
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Adam K",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302789_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T21:00:00",
+      "endTime": "2026-12-19T23:59:00",
+      "courts": [
+        "Court 8",
+        "Court 5",
+        "Court 7 (Livestreaming)",
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Adam R",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302789_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-19T21:00:00",
+      "endTime": "2026-12-19T23:59:00",
+      "courts": [
+        "Court 8",
+        "Court 5",
+        "Court 7 (Livestreaming)",
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Kevin C",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302787_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T18:30:00",
+      "endTime": "2026-12-19T21:00:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 5",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Dyan C",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302789_highint",
+      "title": "Open Play - High Intermediate",
+      "startTime": "2026-12-19T21:00:00",
+      "endTime": "2026-12-19T23:59:00",
+      "courts": [
+        "Court 12 (Livestreaming)",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Jason Z",
       "checkedIn": false
     },
     {
@@ -2291,55 +2231,16 @@
       "checkedIn": false
     },
     {
-      "eventId": 2302795,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-20T09:00:00",
-      "endTime": "2026-12-20T11:00:00",
+      "eventId": "2317398_int",
+      "title": "Weekend Early Open Play - Intermediate",
+      "startTime": "2026-12-20T07:00:00",
+      "endTime": "2026-12-20T09:00:00",
       "courts": [
         "Court 8",
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)"
+        "Court 10 (Livestreaming)",
+        "Court 7 (Livestreaming)"
       ],
-      "playerName": "Dan C",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2302795,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-20T09:00:00",
-      "endTime": "2026-12-20T11:00:00",
-      "courts": [
-        "Court 8",
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)"
-      ],
-      "playerName": "Hannah S",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2302795,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-20T09:00:00",
-      "endTime": "2026-12-20T11:00:00",
-      "courts": [
-        "Court 8",
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)"
-      ],
-      "playerName": "Chayla A",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2302795,
-      "title": "3.25+ Open Play",
-      "startTime": "2026-12-20T09:00:00",
-      "endTime": "2026-12-20T11:00:00",
-      "courts": [
-        "Court 8",
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)"
-      ],
-      "playerName": "Camilo J",
+      "playerName": "Christine M",
       "checkedIn": false
     },
     {
@@ -2465,7 +2366,6 @@
       "startTime": "2026-12-20T13:00:00",
       "endTime": "2026-12-20T15:30:00",
       "courts": [
-        "Court 8",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)",
         "Court 5",
@@ -2481,7 +2381,6 @@
       "startTime": "2026-12-20T13:00:00",
       "endTime": "2026-12-20T15:30:00",
       "courts": [
-        "Court 8",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)",
         "Court 5",
@@ -2497,7 +2396,6 @@
       "startTime": "2026-12-20T13:00:00",
       "endTime": "2026-12-20T15:30:00",
       "courts": [
-        "Court 8",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)",
         "Court 5",
@@ -2513,7 +2411,6 @@
       "startTime": "2026-12-20T13:00:00",
       "endTime": "2026-12-20T15:30:00",
       "courts": [
-        "Court 8",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)",
         "Court 5",
@@ -2524,12 +2421,23 @@
       "checkedIn": false
     },
     {
+      "eventId": "2302805_advbeg",
+      "title": "Open Play - Advanced Beginner",
+      "startTime": "2026-12-20T18:00:00",
+      "endTime": "2026-12-20T20:30:00",
+      "courts": [
+        "Court 5",
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Sheena P",
+      "checkedIn": false
+    },
+    {
       "eventId": "2302803_int",
       "title": "Open Play - Intermediate",
       "startTime": "2026-12-20T13:00:00",
       "endTime": "2026-12-20T15:30:00",
       "courts": [
-        "Court 8",
         "Court 7 (Livestreaming)",
         "Court 4 (Livestreaming)",
         "Court 5",
@@ -2547,6 +2455,7 @@
       "courts": [
         "Court 10 (Livestreaming)",
         "Court 8",
+        "Court 7 (Livestreaming)",
         "Court 12 (Livestreaming)"
       ],
       "playerName": "Kristelle M",
@@ -2559,8 +2468,7 @@
       "endTime": "2026-12-20T20:30:00",
       "courts": [
         "Court 5",
-        "Court 4 (Livestreaming)",
-        "Court 7 (Livestreaming)"
+        "Court 4 (Livestreaming)"
       ],
       "playerName": "Lyra O",
       "checkedIn": false
@@ -2573,22 +2481,10 @@
       "courts": [
         "Court 10 (Livestreaming)",
         "Court 8",
+        "Court 7 (Livestreaming)",
         "Court 12 (Livestreaming)"
       ],
       "playerName": "Ann J",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302805_advbeg",
-      "title": "Open Play - Advanced Beginner",
-      "startTime": "2026-12-20T18:00:00",
-      "endTime": "2026-12-20T20:30:00",
-      "courts": [
-        "Court 5",
-        "Court 4 (Livestreaming)",
-        "Court 7 (Livestreaming)"
-      ],
-      "playerName": "Sheena P",
       "checkedIn": false
     },
     {
@@ -2599,6 +2495,7 @@
       "courts": [
         "Court 10 (Livestreaming)",
         "Court 8",
+        "Court 7 (Livestreaming)",
         "Court 12 (Livestreaming)"
       ],
       "playerName": "Ella S",
@@ -2611,10 +2508,37 @@
       "endTime": "2026-12-20T20:30:00",
       "courts": [
         "Court 5",
-        "Court 4 (Livestreaming)",
-        "Court 7 (Livestreaming)"
+        "Court 4 (Livestreaming)"
       ],
       "playerName": "Desiree P",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302805_advbeg",
+      "title": "Open Play - Advanced Beginner",
+      "startTime": "2026-12-20T18:00:00",
+      "endTime": "2026-12-20T20:30:00",
+      "courts": [
+        "Court 5",
+        "Court 4 (Livestreaming)"
+      ],
+      "playerName": "Karen B",
+      "checkedIn": false
+    },
+    {
+      "eventId": "2302807_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-20T20:30:00",
+      "endTime": "2026-12-20T23:00:00",
+      "courts": [
+        "Court 4 (Livestreaming)",
+        "Court 5",
+        "Court 8",
+        "Court 12 (Livestreaming)",
+        "Court 7 (Livestreaming)",
+        "Court 10 (Livestreaming)"
+      ],
+      "playerName": "Christian P",
       "checkedIn": false
     },
     {
@@ -2656,16 +2580,17 @@
       "checkedIn": false
     },
     {
-      "eventId": "2317398_int",
-      "title": "Weekend Early Open Play - Intermediate",
-      "startTime": "2026-12-20T07:00:00",
-      "endTime": "2026-12-20T09:00:00",
+      "eventId": "2302805_int",
+      "title": "Open Play - Intermediate",
+      "startTime": "2026-12-20T18:00:00",
+      "endTime": "2026-12-20T20:30:00",
       "courts": [
-        "Court 8",
         "Court 10 (Livestreaming)",
-        "Court 7 (Livestreaming)"
+        "Court 8",
+        "Court 7 (Livestreaming)",
+        "Court 12 (Livestreaming)"
       ],
-      "playerName": "Christine M",
+      "playerName": "Sri V",
       "checkedIn": false
     },
     {
@@ -2741,35 +2666,6 @@
         "Court 2"
       ],
       "playerName": "Kenneth C",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302805_advbeg",
-      "title": "Open Play - Advanced Beginner",
-      "startTime": "2026-12-20T18:00:00",
-      "endTime": "2026-12-20T20:30:00",
-      "courts": [
-        "Court 5",
-        "Court 4 (Livestreaming)",
-        "Court 7 (Livestreaming)"
-      ],
-      "playerName": "Karen B",
-      "checkedIn": false
-    },
-    {
-      "eventId": "2302807_int",
-      "title": "Open Play - Intermediate",
-      "startTime": "2026-12-20T20:30:00",
-      "endTime": "2026-12-20T23:00:00",
-      "courts": [
-        "Court 4 (Livestreaming)",
-        "Court 5",
-        "Court 8",
-        "Court 12 (Livestreaming)",
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)"
-      ],
-      "playerName": "Christian P",
       "checkedIn": false
     },
     {
