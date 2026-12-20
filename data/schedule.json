@@ -1,12 +1,7 @@
 {
-  "lastUpdated": "2026-12-20T15:57:00Z",
+  "lastUpdated": "2026-12-20T15:59:14Z",
   "date": "2026-12-20",
   "courtHosts": [
-    {
-      "start": "15:00",
-      "end": "18:00",
-      "host": "Wendy X"
-    },
     {
       "start": "13:00",
       "end": "18:00",
@@ -15,12 +10,17 @@
     {
       "start": "11:00",
       "end": "15:00",
-      "host": "Jasper B"
+      "host": "Sheila B"
     },
     {
       "start": "11:00",
       "end": "15:00",
-      "host": "Sheila B"
+      "host": "Jasper B"
+    },
+    {
+      "start": "15:00",
+      "end": "18:00",
+      "host": "Wendy X"
     }
   ],
   "courtOverrides": [],
@@ -247,7 +247,7 @@
         "Court 1 (Livestreaming)"
       ],
       "playerName": "Timothy L",
-      "checkedIn": false
+      "checkedIn": true
     },
     {
       "eventId": 2302799,
@@ -771,14 +771,18 @@
       "checkedIn": true
     },
     {
-      "eventId": 2414954,
-      "title": "DUPR Rated Games 3.25+",
-      "startTime": "2026-12-20T13:00:00",
-      "endTime": "2026-12-20T15:00:00",
+      "eventId": 2300506,
+      "title": "3.25+ Gated Open Play",
+      "startTime": "2026-12-21T19:30:00",
+      "endTime": "2026-12-21T21:30:00",
       "courts": [
-        "Court 6"
+        "Court 8",
+        "Court 11",
+        "Court 12 (Livestreaming)",
+        "Court 7 (Livestreaming)",
+        "Court 10 (Livestreaming)"
       ],
-      "playerName": "Nelson C",
+      "playerName": "Jayce O",
       "checkedIn": false
     },
     {
@@ -823,28 +827,17 @@
       "checkedIn": false
     },
     {
-      "eventId": 2162309,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-21T19:30:00",
-      "endTime": "2026-12-21T21:30:00",
+      "eventId": 2300477,
+      "title": "3.25-3.75 Gated Open Play",
+      "startTime": "2026-12-21T17:30:00",
+      "endTime": "2026-12-21T19:30:00",
       "courts": [
-        "Court 2",
-        "Court 1 (Livestreaming)",
-        "Court 5"
+        "Court 11",
+        "Court 10 (Livestreaming)",
+        "Court 12 (Livestreaming)"
       ],
-      "playerName": "Richard D",
+      "playerName": "Patrick T",
       "checkedIn": true
-    },
-    {
-      "eventId": 2414954,
-      "title": "DUPR Rated Games 3.25+",
-      "startTime": "2026-12-20T13:00:00",
-      "endTime": "2026-12-20T15:00:00",
-      "courts": [
-        "Court 6"
-      ],
-      "playerName": "Rishi K",
-      "checkedIn": false
     },
     {
       "eventId": "2302803_int",
@@ -984,6 +977,23 @@
       "checkedIn": false
     },
     {
+      "eventId": "2336765_int",
+      "title": "Open Play | Play til 1AM - Intermediate",
+      "startTime": "2026-12-21T21:30:00",
+      "endTime": "2026-12-21T23:59:00",
+      "courts": [
+        "Court 7 (Livestreaming)",
+        "Court 3",
+        "Court 2",
+        "Court 8",
+        "Court 5",
+        "Court 10 (Livestreaming)",
+        "Court 6"
+      ],
+      "playerName": "Jordi F",
+      "checkedIn": false
+    },
+    {
       "eventId": 2299540,
       "title": "3.75 - 4.25 Open Play",
       "startTime": "2026-12-21T17:30:00",
@@ -994,6 +1004,17 @@
         "Court 2"
       ],
       "playerName": "Andrew H",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2414954,
+      "title": "DUPR Rated Games 3.25+",
+      "startTime": "2026-12-20T13:00:00",
+      "endTime": "2026-12-20T15:00:00",
+      "courts": [
+        "Court 6"
+      ],
+      "playerName": "Nelson C",
       "checkedIn": false
     },
     {
@@ -1034,21 +1055,6 @@
       "checkedIn": false
     },
     {
-      "eventId": 2300506,
-      "title": "3.25+ Gated Open Play",
-      "startTime": "2026-12-21T19:30:00",
-      "endTime": "2026-12-21T21:30:00",
-      "courts": [
-        "Court 8",
-        "Court 11",
-        "Court 12 (Livestreaming)",
-        "Court 7 (Livestreaming)",
-        "Court 10 (Livestreaming)"
-      ],
-      "playerName": "Jayce O",
-      "checkedIn": false
-    },
-    {
       "eventId": "2302805_adv",
       "title": "Open Play - Advanced",
       "startTime": "2026-12-20T18:00:00",
@@ -1074,6 +1080,30 @@
         "Court 10 (Livestreaming)"
       ],
       "playerName": "TT L",
+      "checkedIn": false
+    },
+    {
+      "eventId": 2162309,
+      "title": "3.5-4.0 Gated Open Play",
+      "startTime": "2026-12-21T19:30:00",
+      "endTime": "2026-12-21T21:30:00",
+      "courts": [
+        "Court 2",
+        "Court 1 (Livestreaming)",
+        "Court 5"
+      ],
+      "playerName": "Richard D",
+      "checkedIn": true
+    },
+    {
+      "eventId": 2414954,
+      "title": "DUPR Rated Games 3.25+",
+      "startTime": "2026-12-20T13:00:00",
+      "endTime": "2026-12-20T15:00:00",
+      "courts": [
+        "Court 6"
+      ],
+      "playerName": "Rishi K",
       "checkedIn": false
     },
     {
@@ -1104,19 +1134,6 @@
       ],
       "playerName": "Cliff C",
       "checkedIn": false
-    },
-    {
-      "eventId": 2300477,
-      "title": "3.25-3.75 Gated Open Play",
-      "startTime": "2026-12-21T17:30:00",
-      "endTime": "2026-12-21T19:30:00",
-      "courts": [
-        "Court 11",
-        "Court 10 (Livestreaming)",
-        "Court 12 (Livestreaming)"
-      ],
-      "playerName": "Patrick T",
-      "checkedIn": true
     },
     {
       "eventId": 2300468,
