@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-21T02:59:07Z",
+  "lastUpdated": "2026-12-21T03:01:24Z",
   "date": "2026-12-20",
   "courtHosts": [
+    {
+      "start": "11:00",
+      "end": "15:00",
+      "host": "Sheila B"
+    },
+    {
+      "start": "15:00",
+      "end": "18:00",
+      "host": "Wendy X"
+    },
     {
       "start": "13:00",
       "end": "18:00",
@@ -10,17 +20,7 @@
     {
       "start": "11:00",
       "end": "15:00",
-      "host": "Sheila B"
-    },
-    {
-      "start": "11:00",
-      "end": "15:00",
       "host": "Jasper B"
-    },
-    {
-      "start": "15:00",
-      "end": "18:00",
-      "host": "Wendy X"
     },
     {
       "start": "21:00",
@@ -84,6 +84,12 @@
       "holderLabel": "",
       "startTime": "2026-12-20T16:00:00",
       "endTime": "2026-12-20T17:00:00"
+    },
+    {
+      "court": "Court 9",
+      "holderLabel": "Yocheved G.",
+      "startTime": "2026-12-21T22:00:00",
+      "endTime": "2026-12-21T23:00:00"
     },
     {
       "court": "Court 3",
@@ -551,17 +557,6 @@
         "Court 1 (Livestreaming)"
       ],
       "playerName": "Juliet L",
-      "checkedIn": true
-    },
-    {
-      "eventId": 2348499,
-      "title": "4.0+ Open Play",
-      "startTime": "2026-12-22T17:30:00",
-      "endTime": "2026-12-22T19:30:00",
-      "courts": [
-        "Court 12 (Livestreaming)"
-      ],
-      "playerName": "Richard D",
       "checkedIn": true
     },
     {
@@ -1143,6 +1138,17 @@
       "checkedIn": false
     },
     {
+      "eventId": 2348499,
+      "title": "4.0+ Open Play",
+      "startTime": "2026-12-22T17:30:00",
+      "endTime": "2026-12-22T19:30:00",
+      "courts": [
+        "Court 12 (Livestreaming)"
+      ],
+      "playerName": "Richard D",
+      "checkedIn": true
+    },
+    {
       "eventId": 2301844,
       "title": "3.5-4.0 Gated Open Play",
       "startTime": "2026-12-22T17:30:00",
@@ -1313,6 +1319,20 @@
       "checkedIn": true
     },
     {
+      "eventId": 2301844,
+      "title": "3.5-4.0 Gated Open Play",
+      "startTime": "2026-12-22T17:30:00",
+      "endTime": "2026-12-22T19:30:00",
+      "courts": [
+        "Court 10 (Livestreaming)",
+        "Court 7 (Livestreaming)",
+        "Court 8",
+        "Court 11"
+      ],
+      "playerName": "Isaac L",
+      "checkedIn": false
+    },
+    {
       "eventId": "2336765_advbeg",
       "title": "Open Play | Play til 1AM - Advanced Beginner",
       "startTime": "2026-12-21T21:30:00",
@@ -1388,20 +1408,6 @@
         "Court 1 (Livestreaming)",
         "Court 8",
         "Court 7 (Livestreaming)"
-      ],
-      "playerName": "Isaac L",
-      "checkedIn": false
-    },
-    {
-      "eventId": 2301844,
-      "title": "3.5-4.0 Gated Open Play",
-      "startTime": "2026-12-22T17:30:00",
-      "endTime": "2026-12-22T19:30:00",
-      "courts": [
-        "Court 10 (Livestreaming)",
-        "Court 7 (Livestreaming)",
-        "Court 8",
-        "Court 11"
       ],
       "playerName": "Isaac L",
       "checkedIn": false
