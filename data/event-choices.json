@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T16:45:58.821251+00:00Z",
+  "lastUpdated": "2026-12-26T20:30:24.808844+00:00Z",
   "events": {
     "2162309": {
       "eventId": "2162309",
@@ -12,9 +12,10 @@
             "2",
             "5"
           ],
-          "totalRegistered": 4,
+          "totalRegistered": 5,
           "questions": [],
           "registrants": [
+            "Benny W.",
             "Elena G.",
             "Jimmy J.",
             "Stephanie L.",
@@ -43,52 +44,6 @@
         }
       ]
     },
-    "2299441": {
-      "eventId": "2299441",
-      "title": "Morning Mixer | Rotating Partner",
-      "sessions": [
-        {
-          "startTime": "2026-12-28T09:00:00",
-          "endTime": "2026-12-28T11:00:00",
-          "courts": [
-            "7",
-            "8",
-            "10"
-          ],
-          "totalRegistered": 7,
-          "questions": [],
-          "registrants": [
-            "Ben M.",
-            "Dean J C.",
-            "Jerry N.",
-            "Jess H.",
-            "Nicole R.",
-            "Sue M.",
-            "Tiffany L."
-          ]
-        }
-      ]
-    },
-    "2299376": {
-      "eventId": "2299376",
-      "title": "Morning Mixer | Rotating Partner",
-      "sessions": [
-        {
-          "startTime": "2026-12-28T07:00:00",
-          "endTime": "2026-12-28T09:00:00",
-          "courts": [
-            "7",
-            "8",
-            "10"
-          ],
-          "totalRegistered": 1,
-          "questions": [],
-          "registrants": [
-            "Sue M."
-          ]
-        }
-      ]
-    },
     "2160558": {
       "eventId": "2160558",
       "title": "Lunch Break Open Play",
@@ -104,11 +59,11 @@
             "10",
             "12"
           ],
-          "totalRegistered": 3,
+          "totalRegistered": 4,
           "questions": [
             {
               "question": "Selected Playing Levels",
-              "totalResponses": 3,
+              "totalResponses": 4,
               "choices": [
                 {
                   "choice": "Advanced Beginner",
@@ -119,7 +74,7 @@
                 {
                   "choice": "Intermediate",
                   "count": 1,
-                  "percentage": 33.3,
+                  "percentage": 25.0,
                   "players": [
                     "Winnie Z."
                   ]
@@ -127,7 +82,7 @@
                 {
                   "choice": "High Intermediate",
                   "count": 2,
-                  "percentage": 66.7,
+                  "percentage": 50.0,
                   "players": [
                     "Chris L.",
                     "Guillermo E."
@@ -135,9 +90,11 @@
                 },
                 {
                   "choice": "Advanced",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
+                  "count": 1,
+                  "percentage": 25.0,
+                  "players": [
+                    "Timothy A."
+                  ]
                 }
               ]
             }
@@ -145,7 +102,29 @@
           "registrants": [
             "Chris L.",
             "Guillermo E.",
+            "Timothy A.",
             "Winnie Z."
+          ]
+        }
+      ]
+    },
+    "2301935": {
+      "eventId": "2301935",
+      "title": "3.75-4.25 Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-30T17:30:00",
+          "endTime": "2026-12-30T19:30:00",
+          "courts": [
+            "2",
+            "4"
+          ],
+          "totalRegistered": 3,
+          "questions": [],
+          "registrants": [
+            "Benny W.",
+            "Peter F.",
+            "Stephanie L."
           ]
         }
       ]
@@ -217,24 +196,86 @@
         }
       ]
     },
-    "2300477": {
-      "eventId": "2300477",
-      "title": "3.25-3.75 Gated Open Play",
+    "2333160": {
+      "eventId": "2333160",
+      "title": "Hosts",
       "sessions": [
         {
-          "startTime": "2026-12-28T17:30:00",
-          "endTime": "2026-12-28T19:30:00",
+          "startTime": "2026-12-26T17:00:00",
+          "endTime": "2026-12-26T22:00:00",
           "courts": [
-            "10",
-            "11",
-            "12"
+            "Hosts/Guests"
           ],
           "totalRegistered": 3,
           "questions": [],
           "registrants": [
-            "Patrick T.",
-            "Saurav L.",
-            "Tt L."
+            "Nelson C.",
+            "Wendy X.",
+            "Winnie Z."
+          ]
+        },
+        {
+          "startTime": "2026-12-27T17:00:00",
+          "endTime": "2026-12-27T22:00:00",
+          "courts": [
+            "Hosts/Guests"
+          ],
+          "totalRegistered": 2,
+          "questions": [],
+          "registrants": [
+            "Nelson C.",
+            "Wendy X."
+          ]
+        },
+        {
+          "startTime": "2026-12-28T17:00:00",
+          "endTime": "2026-12-28T22:00:00",
+          "courts": [
+            "Hosts/Guests"
+          ],
+          "totalRegistered": 1,
+          "questions": [],
+          "registrants": [
+            "Winnie Z."
+          ]
+        },
+        {
+          "startTime": "2026-12-29T17:00:00",
+          "endTime": "2026-12-29T22:00:00",
+          "courts": [
+            "Hosts/Guests"
+          ],
+          "totalRegistered": 2,
+          "questions": [],
+          "registrants": [
+            "Kirby E.",
+            "Sheila B."
+          ]
+        }
+      ]
+    },
+    "2299441": {
+      "eventId": "2299441",
+      "title": "Morning Mixer | Rotating Partner",
+      "sessions": [
+        {
+          "startTime": "2026-12-28T09:00:00",
+          "endTime": "2026-12-28T11:00:00",
+          "courts": [
+            "7",
+            "8",
+            "10"
+          ],
+          "totalRegistered": 7,
+          "questions": [],
+          "registrants": [
+            "Ben M.",
+            "Dean J C.",
+            "Jerry N.",
+            "Jess H.",
+            "Nicole R.",
+            "Sue M.",
+            "Tiffany L."
           ]
         }
       ]
@@ -260,6 +301,32 @@
         }
       ]
     },
+    "2299376": {
+      "eventId": "2299376",
+      "title": "Morning Mixer | Rotating Partner",
+      "sessions": [
+        {
+          "startTime": "2026-12-28T07:00:00",
+          "endTime": "2026-12-28T09:00:00",
+          "courts": [
+            "7",
+            "8",
+            "10"
+          ],
+          "totalRegistered": 7,
+          "questions": [],
+          "registrants": [
+            "Alvan L.",
+            "Kieth J.",
+            "Michael L.",
+            "Norman P.",
+            "Sue M.",
+            "William J.",
+            "Wilson T."
+          ]
+        }
+      ]
+    },
     "2299594": {
       "eventId": "2299594",
       "title": "Rise and Grind Drill/Play",
@@ -271,26 +338,6 @@
             "7",
             "8",
             "10"
-          ],
-          "totalRegistered": 1,
-          "questions": [],
-          "registrants": [
-            "Sue M."
-          ]
-        }
-      ]
-    },
-    "2301926": {
-      "eventId": "2301926",
-      "title": "Morning Brew and Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-30T07:00:00",
-          "endTime": "2026-12-30T09:00:00",
-          "courts": [
-            "7",
-            "10",
-            "12"
           ],
           "totalRegistered": 1,
           "questions": [],
@@ -312,11 +359,34 @@
             "2",
             "4"
           ],
-          "totalRegistered": 2,
+          "totalRegistered": 3,
           "questions": [],
           "registrants": [
+            "Benny W.",
             "Elena G.",
             "Stephanie L."
+          ]
+        }
+      ]
+    },
+    "2300477": {
+      "eventId": "2300477",
+      "title": "3.25-3.75 Gated Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-28T17:30:00",
+          "endTime": "2026-12-28T19:30:00",
+          "courts": [
+            "10",
+            "11",
+            "12"
+          ],
+          "totalRegistered": 3,
+          "questions": [],
+          "registrants": [
+            "Patrick T.",
+            "Saurav L.",
+            "Tt L."
           ]
         }
       ]
@@ -344,442 +414,42 @@
         }
       ]
     },
-    "2301927": {
-      "eventId": "2301927",
-      "title": "Midweek Open Play",
+    "2300468": {
+      "eventId": "2300468",
+      "title": "3.25+ Open Play",
       "sessions": [
         {
-          "startTime": "2026-12-30T09:00:00",
-          "endTime": "2026-12-30T11:00:00",
+          "startTime": "2026-12-28T17:30:00",
+          "endTime": "2026-12-28T19:30:00",
           "courts": [
-            "7",
-            "10",
-            "12"
+            "3",
+            "5",
+            "6"
           ],
-          "totalRegistered": 9,
-          "questions": [
-            {
-              "question": "Selected Playing Levels",
-              "totalResponses": 9,
-              "choices": [
-                {
-                  "choice": "Advanced Beginner",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "Intermediate",
-                  "count": 3,
-                  "percentage": 33.3,
-                  "players": [
-                    "Lillian H.",
-                    "Matthew W.",
-                    "Winnie Z."
-                  ]
-                },
-                {
-                  "choice": "High Intermediate",
-                  "count": 6,
-                  "percentage": 66.7,
-                  "players": [
-                    "Ben M.",
-                    "Chris L.",
-                    "Guillermo E.",
-                    "Sue M.",
-                    "Tracy H.",
-                    "William H."
-                  ]
-                },
-                {
-                  "choice": "Advanced",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                }
-              ]
-            }
-          ],
+          "totalRegistered": 1,
+          "questions": [],
           "registrants": [
-            "Ben M.",
-            "Chris L.",
-            "Guillermo E.",
-            "Lillian H.",
-            "Matthew W.",
-            "Sue M.",
-            "Tracy H.",
-            "William H.",
-            "Winnie Z."
+            "Christopher G."
           ]
         }
       ]
     },
-    "2301935": {
-      "eventId": "2301935",
-      "title": "3.75-4.25 Open Play",
+    "2300500": {
+      "eventId": "2300500",
+      "title": "3.25+ Open Play",
       "sessions": [
         {
-          "startTime": "2026-12-30T17:30:00",
-          "endTime": "2026-12-30T19:30:00",
+          "startTime": "2026-12-28T19:30:00",
+          "endTime": "2026-12-28T21:30:00",
           "courts": [
-            "2",
-            "4"
+            "3",
+            "6"
           ],
           "totalRegistered": 2,
           "questions": [],
           "registrants": [
-            "Peter F.",
-            "Stephanie L."
-          ]
-        }
-      ]
-    },
-    "2302783": {
-      "eventId": "2302783",
-      "title": "Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-26T13:00:00",
-          "endTime": "2026-12-26T16:00:00",
-          "courts": [
-            "1",
-            "2",
-            "4",
-            "5",
-            "8",
-            "10",
-            "11",
-            "12"
-          ],
-          "totalRegistered": 11,
-          "questions": [
-            {
-              "question": "Selected Playing Levels",
-              "totalResponses": 9,
-              "choices": [
-                {
-                  "choice": "Advanced Beginner",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "Intermediate",
-                  "count": 2,
-                  "percentage": 22.2,
-                  "players": [
-                    "Jack L.",
-                    "Martin H."
-                  ]
-                },
-                {
-                  "choice": "High Intermediate",
-                  "count": 5,
-                  "percentage": 55.6,
-                  "players": [
-                    "Aaron Katez L.",
-                    "Chok L.",
-                    "Christian A.",
-                    "Tony C.",
-                    "Zhen Z."
-                  ]
-                },
-                {
-                  "choice": "Advanced",
-                  "count": 2,
-                  "percentage": 22.2,
-                  "players": [
-                    "Andy C.",
-                    "Weisberg T."
-                  ]
-                }
-              ]
-            }
-          ],
-          "registrants": [
-            "Aaron Katez L.",
-            "Aaron L.",
-            "Andy C.",
-            "Chok L.",
-            "Christian A.",
-            "Jack L.",
-            "Martin H.",
-            "Tony C.",
-            "Weisberg T.",
-            "Wilson N.",
-            "Zhen Z."
-          ]
-        }
-      ]
-    },
-    "2302777": {
-      "eventId": "2302777",
-      "title": "3.5-4.0 Gated Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-26T11:00:00",
-          "endTime": "2026-12-26T13:00:00",
-          "courts": [
-            "1",
-            "4",
-            "5"
-          ],
-          "totalRegistered": 17,
-          "questions": [],
-          "registrants": [
-            "Aaron Katez L.",
-            "Aaron L.",
-            "Andrew C.",
-            "Anthony K.",
-            "Eric P.",
-            "Ghulam M.",
-            "Guillermo E.",
-            "Jimmy J.",
-            "Joshua C.",
-            "Julian B.",
-            "Karl H.",
-            "Kimberly C.",
-            "Kris S.",
-            "Matthew L T.",
-            "Matthew T.",
-            "Nicholas B.",
-            "Nikki M."
-          ]
-        }
-      ]
-    },
-    "2302800": {
-      "eventId": "2302800",
-      "title": "3.25+ Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-27T11:00:00",
-          "endTime": "2026-12-27T13:00:00",
-          "courts": [
-            "1",
-            "2",
-            "4",
-            "5"
-          ],
-          "totalRegistered": 24,
-          "questions": [],
-          "registrants": [
-            "Aaron B.",
-            "Aaron Paul B.",
-            "Alana G.",
-            "Alex I.",
-            "Barry J.",
-            "Bryce D.",
-            "Bryce D.",
-            "Dean C.",
-            "Dean J C.",
-            "George K.",
-            "James H.",
-            "Jim F.",
-            "Kyung C.",
-            "Kyung Me C.",
-            "Melody E.",
-            "Pablo R.",
-            "Patrick T.",
-            "Paula G.",
-            "Shay Li S.",
-            "Shay S.",
-            "Simon M.",
-            "Steve L.",
-            "Val T.",
-            "Will L."
-          ]
-        }
-      ]
-    },
-    "2302787": {
-      "eventId": "2302787",
-      "title": "Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-26T18:30:00",
-          "endTime": "2026-12-26T21:00:00",
-          "courts": [
-            "1",
-            "2",
-            "4",
-            "5",
-            "7",
-            "8",
-            "10",
-            "12"
-          ],
-          "totalRegistered": 9,
-          "questions": [
-            {
-              "question": "Selected Playing Levels",
-              "totalResponses": 9,
-              "choices": [
-                {
-                  "choice": "Advanced Beginner",
-                  "count": 2,
-                  "percentage": 22.2,
-                  "players": [
-                    "Chunming S.",
-                    "Jenny G."
-                  ]
-                },
-                {
-                  "choice": "Intermediate",
-                  "count": 3,
-                  "percentage": 33.3,
-                  "players": [
-                    "George S.",
-                    "Patricia C.",
-                    "Ruth O."
-                  ]
-                },
-                {
-                  "choice": "High Intermediate",
-                  "count": 2,
-                  "percentage": 22.2,
-                  "players": [
-                    "Cesar G.",
-                    "Steve K."
-                  ]
-                },
-                {
-                  "choice": "Advanced",
-                  "count": 2,
-                  "percentage": 22.2,
-                  "players": [
-                    "Kara L.",
-                    "Minh D."
-                  ]
-                }
-              ]
-            }
-          ],
-          "registrants": [
-            "Cesar G.",
-            "Chunming S.",
-            "George S.",
-            "Jenny G.",
-            "Kara L.",
-            "Minh D.",
-            "Patricia C.",
-            "Ruth O.",
-            "Steve K."
-          ]
-        }
-      ]
-    },
-    "2302803": {
-      "eventId": "2302803",
-      "title": "Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-27T13:00:00",
-          "endTime": "2026-12-27T15:30:00",
-          "courts": [
-            "1",
-            "2",
-            "4",
-            "7",
-            "8",
-            "10",
-            "11",
-            "12"
-          ],
-          "totalRegistered": 29,
-          "questions": [
-            {
-              "question": "Selected Playing Levels",
-              "totalResponses": 27,
-              "choices": [
-                {
-                  "choice": "Advanced Beginner",
-                  "count": 6,
-                  "percentage": 22.2,
-                  "players": [
-                    "Abel L P.",
-                    "Chloe R.",
-                    "Elaine R.",
-                    "Mandy C.",
-                    "Susan P.",
-                    "Terrence R."
-                  ]
-                },
-                {
-                  "choice": "Intermediate",
-                  "count": 9,
-                  "percentage": 33.3,
-                  "players": [
-                    "George H.",
-                    "George K.",
-                    "Kenn T.",
-                    "Kenneth H.",
-                    "Matthew W.",
-                    "Maya R.",
-                    "Morgan J.",
-                    "Tori C.",
-                    "Tt L."
-                  ]
-                },
-                {
-                  "choice": "High Intermediate",
-                  "count": 10,
-                  "percentage": 37.0,
-                  "players": [
-                    "Christopher G.",
-                    "Kan H.",
-                    "Michael L.",
-                    "Pablo R.",
-                    "Patrick T.",
-                    "Steve L.",
-                    "Tracy H.",
-                    "Ulysses C.",
-                    "Victor C.",
-                    "William H."
-                  ]
-                },
-                {
-                  "choice": "Advanced",
-                  "count": 2,
-                  "percentage": 7.4,
-                  "players": [
-                    "Elena G.",
-                    "Francis A."
-                  ]
-                }
-              ]
-            }
-          ],
-          "registrants": [
-            "Abel L P.",
-            "Abel P.",
-            "Chloe R.",
-            "Christopher G.",
-            "Elaine R.",
-            "Elena G.",
-            "Francis A.",
-            "George H.",
-            "George H.",
-            "George K.",
-            "Kan H.",
-            "Kenn T.",
-            "Kenneth H.",
-            "Mandy C.",
-            "Matthew W.",
-            "Maya R.",
-            "Michael L.",
-            "Morgan J.",
-            "Pablo R.",
-            "Patrick T.",
-            "Steve L.",
-            "Susan P.",
-            "Terrence R.",
-            "Tori C.",
-            "Tracy H.",
-            "Tt L.",
-            "Ulysses C.",
-            "Victor C.",
-            "William H."
+            "Meg S.",
+            "Mikki S."
           ]
         }
       ]
@@ -805,6 +475,121 @@
         }
       ]
     },
+    "2302787": {
+      "eventId": "2302787",
+      "title": "Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-26T18:30:00",
+          "endTime": "2026-12-26T21:00:00",
+          "courts": [
+            "1",
+            "2",
+            "4",
+            "5",
+            "7",
+            "8",
+            "10",
+            "12"
+          ],
+          "totalRegistered": 18,
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 18,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 2,
+                  "percentage": 11.1,
+                  "players": [
+                    "Chunming S.",
+                    "Jenny G."
+                  ]
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 5,
+                  "percentage": 27.8,
+                  "players": [
+                    "George S.",
+                    "Kevin J.",
+                    "Mark N.",
+                    "Patricia C.",
+                    "Ruth O."
+                  ]
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 5,
+                  "percentage": 27.8,
+                  "players": [
+                    "Cesar G.",
+                    "Hailey N.",
+                    "Matthew K.",
+                    "Steve K.",
+                    "Toni T."
+                  ]
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 6,
+                  "percentage": 33.3,
+                  "players": [
+                    "Bryan B.",
+                    "Erick H.",
+                    "Johnpaul M.",
+                    "Kara L.",
+                    "Matthew L T.",
+                    "Minh D."
+                  ]
+                }
+              ]
+            }
+          ],
+          "registrants": [
+            "Bryan B.",
+            "Cesar G.",
+            "Chunming S.",
+            "Erick H.",
+            "George S.",
+            "Hailey N.",
+            "Jenny G.",
+            "Johnpaul M.",
+            "Kara L.",
+            "Kevin J.",
+            "Mark N.",
+            "Matthew K.",
+            "Matthew L T.",
+            "Minh D.",
+            "Patricia C.",
+            "Ruth O.",
+            "Steve K.",
+            "Toni T."
+          ]
+        }
+      ]
+    },
+    "2302790": {
+      "eventId": "2302790",
+      "title": "3.5-4.0 Gated Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-27T09:00:00",
+          "endTime": "2026-12-27T11:00:00",
+          "courts": [
+            "1",
+            "2"
+          ],
+          "totalRegistered": 2,
+          "questions": [],
+          "registrants": [
+            "Brian B.",
+            "Kinley D."
+          ]
+        }
+      ]
+    },
     "2302797": {
       "eventId": "2302797",
       "title": "3.5-4.0 Gated Open Play",
@@ -816,11 +601,14 @@
             "7",
             "10"
           ],
-          "totalRegistered": 5,
+          "totalRegistered": 8,
           "questions": [],
           "registrants": [
+            "Brian B.",
             "Elena G.",
             "Guillermo E.",
+            "Johnpaul Z.",
+            "Karl H.",
             "Ken L.",
             "Michael L.",
             "Yi Z."
@@ -828,347 +616,97 @@
         }
       ]
     },
-    "2300500": {
-      "eventId": "2300500",
-      "title": "3.25+ Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-28T19:30:00",
-          "endTime": "2026-12-28T21:30:00",
-          "courts": [
-            "3",
-            "6"
-          ],
-          "totalRegistered": 2,
-          "questions": [],
-          "registrants": [
-            "Meg S.",
-            "Mikki S."
-          ]
-        }
-      ]
-    },
-    "2336765": {
-      "eventId": "2336765",
-      "title": "Open Play | Play til 1AM",
-      "sessions": [
-        {
-          "startTime": "2026-12-28T21:30:00",
-          "endTime": "2026-12-28T23:59:00",
-          "courts": [
-            "2",
-            "3",
-            "5",
-            "6",
-            "7",
-            "8",
-            "10"
-          ],
-          "totalRegistered": 6,
-          "questions": [
-            {
-              "question": "Selected Playing Levels",
-              "totalResponses": 6,
-              "choices": [
-                {
-                  "choice": "Advanced Beginner",
-                  "count": 3,
-                  "percentage": 50.0,
-                  "players": [
-                    "Dennis H.",
-                    "Jerick H.",
-                    "Ricky C."
-                  ]
-                },
-                {
-                  "choice": "Intermediate",
-                  "count": 3,
-                  "percentage": 50.0,
-                  "players": [
-                    "Chloe R.",
-                    "Jim F.",
-                    "Joseph W."
-                  ]
-                },
-                {
-                  "choice": "High Intermediate",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "Advanced",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                }
-              ]
-            }
-          ],
-          "registrants": [
-            "Chloe R.",
-            "Dennis H.",
-            "Jerick H.",
-            "Jim F.",
-            "Joseph W.",
-            "Ricky C."
-          ]
-        }
-      ]
-    },
-    "2300468": {
-      "eventId": "2300468",
-      "title": "3.25+ Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-28T17:30:00",
-          "endTime": "2026-12-28T19:30:00",
-          "courts": [
-            "3",
-            "5",
-            "6"
-          ],
-          "totalRegistered": 1,
-          "questions": [],
-          "registrants": [
-            "Christopher G."
-          ]
-        }
-      ]
-    },
-    "2301838": {
-      "eventId": "2301838",
-      "title": "3.25+ Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-29T17:30:00",
-          "endTime": "2026-12-29T19:30:00",
-          "courts": [
-            "3",
-            "6"
-          ],
-          "totalRegistered": 1,
-          "questions": [],
-          "registrants": [
-            "Christopher G."
-          ]
-        }
-      ]
-    },
-    "2301953": {
-      "eventId": "2301953",
-      "title": "Rise and Grind Drill/Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-31T07:00:00",
-          "endTime": "2026-12-31T09:00:00",
-          "courts": [
-            "7",
-            "10",
-            "12"
-          ],
-          "totalRegistered": 1,
-          "questions": [],
-          "registrants": [
-            "Sue M."
-          ]
-        }
-      ]
-    },
-    "2301954": {
-      "eventId": "2301954",
-      "title": "Morning Brew Drill & Social",
-      "sessions": [
-        {
-          "startTime": "2026-12-31T09:00:00",
-          "endTime": "2026-12-31T11:00:00",
-          "courts": [
-            "7",
-            "10",
-            "12"
-          ],
-          "totalRegistered": 2,
-          "questions": [
-            {
-              "question": "Selected Playing Levels",
-              "totalResponses": 2,
-              "choices": [
-                {
-                  "choice": "Advanced Beginner",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "Intermediate",
-                  "count": 1,
-                  "percentage": 50.0,
-                  "players": [
-                    "Sue M."
-                  ]
-                },
-                {
-                  "choice": "High Intermediate",
-                  "count": 1,
-                  "percentage": 50.0,
-                  "players": [
-                    "Ben M."
-                  ]
-                },
-                {
-                  "choice": "Advanced",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                }
-              ]
-            }
-          ],
-          "registrants": [
-            "Ben M.",
-            "Sue M."
-          ]
-        }
-      ]
-    },
-    "2301956": {
-      "eventId": "2301956",
-      "title": "Lunch Break Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-31T11:00:00",
-          "endTime": "2026-12-31T13:30:00",
-          "courts": [
-            "7",
-            "10",
-            "12"
-          ],
-          "totalRegistered": 2,
-          "questions": [
-            {
-              "question": "Selected Playing Levels",
-              "totalResponses": 2,
-              "choices": [
-                {
-                  "choice": "Advanced Beginner",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "Intermediate",
-                  "count": 2,
-                  "percentage": 100.0,
-                  "players": [
-                    "Antonio S.",
-                    "Rafa S."
-                  ]
-                },
-                {
-                  "choice": "High Intermediate",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "Advanced",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                }
-              ]
-            }
-          ],
-          "registrants": [
-            "Antonio S.",
-            "Rafa S."
-          ]
-        }
-      ]
-    },
-    "2301933": {
-      "eventId": "2301933",
-      "title": "3.25-3.75 Gated Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-30T17:30:00",
-          "endTime": "2026-12-30T19:30:00",
-          "courts": [
-            "8",
-            "10",
-            "11",
-            "12"
-          ],
-          "totalRegistered": 3,
-          "questions": [],
-          "registrants": [
-            "Guillermo E.",
-            "Melody E.",
-            "Patrick T."
-          ]
-        }
-      ]
-    },
-    "2301947": {
-      "eventId": "2301947",
-      "title": "3.25-3.75 Gated Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-30T19:30:00",
-          "endTime": "2026-12-30T21:30:00",
-          "courts": [
-            "7",
-            "8",
-            "11"
-          ],
-          "totalRegistered": 3,
-          "questions": [],
-          "registrants": [
-            "Alex I.",
-            "Melody E.",
-            "Steve L."
-          ]
-        }
-      ]
-    },
-    "2302616": {
-      "eventId": "2302616",
-      "title": "3.75-4.25 Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-30T19:30:00",
-          "endTime": "2026-12-30T21:30:00",
-          "courts": [
-            "1",
-            "2",
-            "4"
-          ],
-          "totalRegistered": 2,
-          "questions": [],
-          "registrants": [
-            "Guillermo E.",
-            "Stephanie L."
-          ]
-        }
-      ]
-    },
-    "2302775": {
-      "eventId": "2302775",
-      "title": "3.25+ Open Play",
+    "2348179": {
+      "eventId": "2348179",
+      "title": "Hosts/Guests",
       "sessions": [
         {
           "startTime": "2026-12-26T09:00:00",
-          "endTime": "2026-12-26T11:00:00",
+          "endTime": "2026-12-26T17:00:00",
           "courts": [
-            "7",
-            "8",
-            "10"
+            "Hosts/Guests"
           ],
-          "totalRegistered": 2,
+          "totalRegistered": 3,
           "questions": [],
           "registrants": [
-            "Enrico B.",
-            "Simon M."
+            "Nelson C.",
+            "Wendy X.",
+            "Winnie Z."
+          ]
+        },
+        {
+          "startTime": "2026-12-27T09:00:00",
+          "endTime": "2026-12-27T17:00:00",
+          "courts": [
+            "Hosts/Guests"
+          ],
+          "totalRegistered": 5,
+          "questions": [],
+          "registrants": [
+            "Jasper B.",
+            "Kirby E.",
+            "Nelson C.",
+            "Sheila B.",
+            "Wendy X."
+          ]
+        }
+      ]
+    },
+    "2302789": {
+      "eventId": "2302789",
+      "title": "Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-26T21:00:00",
+          "endTime": "2026-12-26T23:59:00",
+          "courts": [
+            "1",
+            "2",
+            "4",
+            "5",
+            "7",
+            "8",
+            "10",
+            "12"
+          ],
+          "totalRegistered": 2,
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 1,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 1,
+                  "percentage": 100.0,
+                  "players": [
+                    "Matthew L T."
+                  ]
+                }
+              ]
+            }
+          ],
+          "registrants": [
+            "Matthew L T.",
+            "Matthew T."
           ]
         }
       ]
@@ -1188,20 +726,25 @@
             "10",
             "12"
           ],
-          "totalRegistered": 7,
+          "totalRegistered": 18,
           "questions": [
             {
               "question": "Selected Playing Levels",
-              "totalResponses": 6,
+              "totalResponses": 17,
               "choices": [
                 {
                   "choice": "Advanced Beginner",
-                  "count": 4,
-                  "percentage": 66.7,
+                  "count": 9,
+                  "percentage": 52.9,
                   "players": [
+                    "Andy L.",
+                    "David G.",
+                    "Elise C.",
+                    "Issac Z.",
                     "Joachim Vryan E.",
                     "Joven E.",
                     "Jvi E.",
+                    "Kaman C.",
                     "Patrick S."
                   ]
                 },
@@ -1213,18 +756,25 @@
                 },
                 {
                   "choice": "High Intermediate",
-                  "count": 2,
-                  "percentage": 33.3,
+                  "count": 7,
+                  "percentage": 41.2,
                   "players": [
                     "Andy C.",
-                    "Andy H."
+                    "Andy H.",
+                    "Jeffrey L.",
+                    "Kd P.",
+                    "Michael L.",
+                    "Sungmin P.",
+                    "Toni T."
                   ]
                 },
                 {
                   "choice": "Advanced",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
+                  "count": 1,
+                  "percentage": 5.9,
+                  "players": [
+                    "Michael C."
+                  ]
                 }
               ]
             }
@@ -1232,73 +782,186 @@
           "registrants": [
             "Andy C.",
             "Andy H.",
+            "Andy L.",
+            "David G.",
+            "Elise C.",
+            "Issac Z.",
+            "Jeffrey L.",
             "Joachim E.",
             "Joachim Vryan E.",
             "Joven E.",
             "Jvi E.",
-            "Patrick S."
+            "Kaman C.",
+            "Kd P.",
+            "Michael C.",
+            "Michael L.",
+            "Patrick S.",
+            "Sungmin P.",
+            "Toni T."
           ]
         }
       ]
     },
-    "2302805": {
-      "eventId": "2302805",
+    "2302795": {
+      "eventId": "2302795",
+      "title": "3.25+ Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-27T09:00:00",
+          "endTime": "2026-12-27T11:00:00",
+          "courts": [
+            "7",
+            "8",
+            "10"
+          ],
+          "totalRegistered": 6,
+          "questions": [],
+          "registrants": [
+            "Earl J S.",
+            "Earl S.",
+            "Kate S.",
+            "Lori K.",
+            "Rachel A.",
+            "Tiffany L."
+          ]
+        }
+      ]
+    },
+    "2302800": {
+      "eventId": "2302800",
+      "title": "3.25+ Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-27T11:00:00",
+          "endTime": "2026-12-27T13:00:00",
+          "courts": [
+            "1",
+            "2",
+            "4",
+            "5"
+          ],
+          "totalRegistered": 22,
+          "questions": [],
+          "registrants": [
+            "Aaron B.",
+            "Alana G.",
+            "Alex I.",
+            "Barry J.",
+            "Bryce D.",
+            "Dean C.",
+            "George K.",
+            "James H.",
+            "Jim F.",
+            "Kinley D.",
+            "Kyung C.",
+            "Kyung Me C.",
+            "Melody E.",
+            "Pablo R.",
+            "Patrick T.",
+            "Paula G.",
+            "Shay S.",
+            "Simon M.",
+            "Steve L.",
+            "Steven A.",
+            "Val T.",
+            "Will L."
+          ]
+        }
+      ]
+    },
+    "2302783": {
+      "eventId": "2302783",
       "title": "Open Play",
       "sessions": [
         {
-          "startTime": "2026-12-27T18:00:00",
-          "endTime": "2026-12-27T20:30:00",
+          "startTime": "2026-12-26T13:00:00",
+          "endTime": "2026-12-26T16:00:00",
           "courts": [
-            "4",
-            "5",
-            "6"
+            "8",
+            "10",
+            "11",
+            "12"
           ],
-          "totalRegistered": 5,
+          "totalRegistered": 22,
           "questions": [
             {
               "question": "Selected Playing Levels",
-              "totalResponses": 5,
+              "totalResponses": 21,
               "choices": [
                 {
                   "choice": "Advanced Beginner",
-                  "count": 2,
-                  "percentage": 40.0,
-                  "players": [
-                    "Mikey W.",
-                    "Sora H."
-                  ]
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
                 },
                 {
                   "choice": "Intermediate",
-                  "count": 3,
-                  "percentage": 60.0,
+                  "count": 1,
+                  "percentage": 4.8,
                   "players": [
-                    "Michael L.",
-                    "Taylor L.",
-                    "Tim F."
+                    "May W."
                   ]
                 },
                 {
                   "choice": "High Intermediate",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
+                  "count": 16,
+                  "percentage": 76.2,
+                  "players": [
+                    "Aaron Katez L.",
+                    "Adityagautham S.",
+                    "Chok L.",
+                    "Christian A.",
+                    "Eric H.",
+                    "Jack L.",
+                    "Jasha B.",
+                    "Kevin L.",
+                    "Koko S.",
+                    "Martin H.",
+                    "Peter B.",
+                    "Tony C.",
+                    "Vinay P.",
+                    "Will K.",
+                    "Wilson N.",
+                    "Zhen Z."
+                  ]
                 },
                 {
                   "choice": "Advanced",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
+                  "count": 4,
+                  "percentage": 19.0,
+                  "players": [
+                    "Andrew C.",
+                    "Andy C.",
+                    "Julian B.",
+                    "Weisberg T."
+                  ]
                 }
               ]
             }
           ],
           "registrants": [
-            "Michael L.",
-            "Mikey W.",
-            "Sora H.",
-            "Taylor L.",
-            "Tim F."
+            "Aaron Katez L.",
+            "Aaron L.",
+            "Adityagautham S.",
+            "Andrew C.",
+            "Andy C.",
+            "Chok L.",
+            "Christian A.",
+            "Eric H.",
+            "Jack L.",
+            "Jasha B.",
+            "Julian B.",
+            "Kevin L.",
+            "Koko S.",
+            "Martin H.",
+            "May W.",
+            "Peter B.",
+            "Tony C.",
+            "Vinay P.",
+            "Weisberg T.",
+            "Will K.",
+            "Wilson N.",
+            "Zhen Z."
           ]
         }
       ]
@@ -1367,256 +1030,6 @@
             "Eric L.",
             "Noelle V.",
             "Yuna N."
-          ]
-        }
-      ]
-    },
-    "2301961": {
-      "eventId": "2301961",
-      "title": "Afternoon Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-31T16:00:00",
-          "endTime": "2026-12-31T18:00:00",
-          "courts": [
-            "7",
-            "8",
-            "10",
-            "12"
-          ],
-          "totalRegistered": 1,
-          "questions": [
-            {
-              "question": "Selected Playing Levels",
-              "totalResponses": 1,
-              "choices": [
-                {
-                  "choice": "Advanced Beginner",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "Intermediate",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "High Intermediate",
-                  "count": 1,
-                  "percentage": 100.0,
-                  "players": [
-                    "Jonwei H."
-                  ]
-                },
-                {
-                  "choice": "Advanced",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                }
-              ]
-            }
-          ],
-          "registrants": [
-            "Jonwei H."
-          ]
-        }
-      ]
-    },
-    "2302780": {
-      "eventId": "2302780",
-      "title": "3.25+ Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-26T11:00:00",
-          "endTime": "2026-12-26T13:00:00",
-          "courts": [
-            "7",
-            "8",
-            "10"
-          ],
-          "totalRegistered": 5,
-          "questions": [],
-          "registrants": [
-            "George K.",
-            "Jack F.",
-            "Melody E.",
-            "Steven A.",
-            "William T."
-          ]
-        }
-      ]
-    },
-    "2333160": {
-      "eventId": "2333160",
-      "title": "Hosts",
-      "sessions": [
-        {
-          "startTime": "2026-12-26T17:00:00",
-          "endTime": "2026-12-26T22:00:00",
-          "courts": [
-            "Hosts/Guests"
-          ],
-          "totalRegistered": 3,
-          "questions": [],
-          "registrants": [
-            "Nelson C.",
-            "Wendy X.",
-            "Winnie Z."
-          ]
-        },
-        {
-          "startTime": "2026-12-27T17:00:00",
-          "endTime": "2026-12-27T22:00:00",
-          "courts": [
-            "Hosts/Guests"
-          ],
-          "totalRegistered": 2,
-          "questions": [],
-          "registrants": [
-            "Nelson C.",
-            "Wendy X."
-          ]
-        },
-        {
-          "startTime": "2026-12-28T17:00:00",
-          "endTime": "2026-12-28T22:00:00",
-          "courts": [
-            "Hosts/Guests"
-          ],
-          "totalRegistered": 1,
-          "questions": [],
-          "registrants": [
-            "Winnie Z."
-          ]
-        }
-      ]
-    },
-    "2302789": {
-      "eventId": "2302789",
-      "title": "Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-26T21:00:00",
-          "endTime": "2026-12-26T23:59:00",
-          "courts": [
-            "1",
-            "2",
-            "4",
-            "5",
-            "7",
-            "8",
-            "10",
-            "12"
-          ],
-          "totalRegistered": 2,
-          "questions": [
-            {
-              "question": "Selected Playing Levels",
-              "totalResponses": 1,
-              "choices": [
-                {
-                  "choice": "Advanced Beginner",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "Intermediate",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "High Intermediate",
-                  "count": 0,
-                  "percentage": 0.0,
-                  "players": []
-                },
-                {
-                  "choice": "Advanced",
-                  "count": 1,
-                  "percentage": 100.0,
-                  "players": [
-                    "Matthew L T."
-                  ]
-                }
-              ]
-            }
-          ],
-          "registrants": [
-            "Matthew L T.",
-            "Matthew T."
-          ]
-        }
-      ]
-    },
-    "2321661": {
-      "eventId": "2321661",
-      "title": "Lunch Break Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-28T11:00:00",
-          "endTime": "2026-12-28T13:30:00",
-          "courts": [
-            "7",
-            "10",
-            "12"
-          ],
-          "totalRegistered": 7,
-          "questions": [
-            {
-              "question": "Selected Playing Levels",
-              "totalResponses": 7,
-              "choices": [
-                {
-                  "choice": "Advanced Beginner",
-                  "count": 2,
-                  "percentage": 28.6,
-                  "players": [
-                    "Jim F.",
-                    "Laura H."
-                  ]
-                },
-                {
-                  "choice": "Intermediate",
-                  "count": 3,
-                  "percentage": 42.9,
-                  "players": [
-                    "Chloe R.",
-                    "Eric L.",
-                    "Jack T."
-                  ]
-                },
-                {
-                  "choice": "High Intermediate",
-                  "count": 1,
-                  "percentage": 14.3,
-                  "players": [
-                    "Patrick T."
-                  ]
-                },
-                {
-                  "choice": "Advanced",
-                  "count": 1,
-                  "percentage": 14.3,
-                  "players": [
-                    "Patrick O."
-                  ]
-                }
-              ]
-            }
-          ],
-          "registrants": [
-            "Chloe R.",
-            "Eric L.",
-            "Jack T.",
-            "Jim F.",
-            "Laura H.",
-            "Patrick O.",
-            "Patrick T."
           ]
         }
       ]
@@ -1751,6 +1164,630 @@
         }
       ]
     },
+    "2336765": {
+      "eventId": "2336765",
+      "title": "Open Play | Play til 1AM",
+      "sessions": [
+        {
+          "startTime": "2026-12-28T21:30:00",
+          "endTime": "2026-12-28T23:59:00",
+          "courts": [
+            "2",
+            "3",
+            "5",
+            "6",
+            "7",
+            "8",
+            "10"
+          ],
+          "totalRegistered": 6,
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 6,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 3,
+                  "percentage": 50.0,
+                  "players": [
+                    "Dennis H.",
+                    "Jerick H.",
+                    "Ricky C."
+                  ]
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 3,
+                  "percentage": 50.0,
+                  "players": [
+                    "Chloe R.",
+                    "Jim F.",
+                    "Joseph W."
+                  ]
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                }
+              ]
+            }
+          ],
+          "registrants": [
+            "Chloe R.",
+            "Dennis H.",
+            "Jerick H.",
+            "Jim F.",
+            "Joseph W.",
+            "Ricky C."
+          ]
+        }
+      ]
+    },
+    "2302803": {
+      "eventId": "2302803",
+      "title": "Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-27T13:00:00",
+          "endTime": "2026-12-27T15:30:00",
+          "courts": [
+            "1",
+            "2",
+            "4",
+            "7",
+            "8",
+            "10",
+            "11",
+            "12"
+          ],
+          "totalRegistered": 38,
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 29,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 2,
+                  "percentage": 6.9,
+                  "players": [
+                    "Elaine R.",
+                    "Susan P."
+                  ]
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 9,
+                  "percentage": 31.0,
+                  "players": [
+                    "George H.",
+                    "George K.",
+                    "Ilya S.",
+                    "Kenneth H.",
+                    "Matthew W.",
+                    "Mirza H.",
+                    "Morgan J.",
+                    "Tt L.",
+                    "Zubair S."
+                  ]
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 14,
+                  "percentage": 48.3,
+                  "players": [
+                    "Chris L.",
+                    "Christopher G.",
+                    "Jl W.",
+                    "Johnpaul Z.",
+                    "Kan H.",
+                    "Michael L.",
+                    "Pablo R.",
+                    "Patrick T.",
+                    "Steve L.",
+                    "Tracy H.",
+                    "Ulysses C.",
+                    "Victor C.",
+                    "William H.",
+                    "Yuyi H."
+                  ]
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 4,
+                  "percentage": 13.8,
+                  "players": [
+                    "Benny W.",
+                    "Elena G.",
+                    "Francis A.",
+                    "Stephanie L."
+                  ]
+                }
+              ]
+            }
+          ],
+          "registrants": [
+            "Abel P.",
+            "Benny W.",
+            "Chloe R.",
+            "Chris L.",
+            "Christopher G.",
+            "Elaine R.",
+            "Elena G.",
+            "Francis A.",
+            "George H.",
+            "George H.",
+            "George K.",
+            "Ilya S.",
+            "Jl W.",
+            "Johnpaul Z.",
+            "Kan H.",
+            "Kenn T.",
+            "Kenneth H.",
+            "Mandy C.",
+            "Matthew W.",
+            "Maya R.",
+            "Michael L.",
+            "Mirza H.",
+            "Morgan J.",
+            "Pablo R.",
+            "Patrick T.",
+            "Peter B.",
+            "Stephanie L.",
+            "Steve L.",
+            "Susan P.",
+            "Terrence R.",
+            "Tori C.",
+            "Tracy H.",
+            "Tt L.",
+            "Ulysses C.",
+            "Victor C.",
+            "William H.",
+            "Yuyi H.",
+            "Zubair S."
+          ]
+        }
+      ]
+    },
+    "2321661": {
+      "eventId": "2321661",
+      "title": "Lunch Break Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-28T11:00:00",
+          "endTime": "2026-12-28T13:30:00",
+          "courts": [
+            "7",
+            "10",
+            "12"
+          ],
+          "totalRegistered": 7,
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 7,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 2,
+                  "percentage": 28.6,
+                  "players": [
+                    "Jim F.",
+                    "Laura H."
+                  ]
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 3,
+                  "percentage": 42.9,
+                  "players": [
+                    "Chloe R.",
+                    "Eric L.",
+                    "Jack T."
+                  ]
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 1,
+                  "percentage": 14.3,
+                  "players": [
+                    "Patrick T."
+                  ]
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 1,
+                  "percentage": 14.3,
+                  "players": [
+                    "Patrick O."
+                  ]
+                }
+              ]
+            }
+          ],
+          "registrants": [
+            "Chloe R.",
+            "Eric L.",
+            "Jack T.",
+            "Jim F.",
+            "Laura H.",
+            "Patrick O.",
+            "Patrick T."
+          ]
+        }
+      ]
+    },
+    "2301927": {
+      "eventId": "2301927",
+      "title": "Midweek Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-30T09:00:00",
+          "endTime": "2026-12-30T11:00:00",
+          "courts": [
+            "7",
+            "10",
+            "12"
+          ],
+          "totalRegistered": 10,
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 10,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 3,
+                  "percentage": 30.0,
+                  "players": [
+                    "Lillian H.",
+                    "Matthew W.",
+                    "Winnie Z."
+                  ]
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 6,
+                  "percentage": 60.0,
+                  "players": [
+                    "Ben M.",
+                    "Chris L.",
+                    "Guillermo E.",
+                    "Sue M.",
+                    "Tracy H.",
+                    "William H."
+                  ]
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 1,
+                  "percentage": 10.0,
+                  "players": [
+                    "Timothy A."
+                  ]
+                }
+              ]
+            }
+          ],
+          "registrants": [
+            "Ben M.",
+            "Chris L.",
+            "Guillermo E.",
+            "Lillian H.",
+            "Matthew W.",
+            "Sue M.",
+            "Timothy A.",
+            "Tracy H.",
+            "William H.",
+            "Winnie Z."
+          ]
+        }
+      ]
+    },
+    "2301954": {
+      "eventId": "2301954",
+      "title": "Morning Brew Drill & Social",
+      "sessions": [
+        {
+          "startTime": "2026-12-31T09:00:00",
+          "endTime": "2026-12-31T11:00:00",
+          "courts": [
+            "7",
+            "10",
+            "12"
+          ],
+          "totalRegistered": 2,
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 2,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 1,
+                  "percentage": 50.0,
+                  "players": [
+                    "Sue M."
+                  ]
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 1,
+                  "percentage": 50.0,
+                  "players": [
+                    "Ben M."
+                  ]
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                }
+              ]
+            }
+          ],
+          "registrants": [
+            "Ben M.",
+            "Sue M."
+          ]
+        }
+      ]
+    },
+    "2301926": {
+      "eventId": "2301926",
+      "title": "Morning Brew and Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-30T07:00:00",
+          "endTime": "2026-12-30T09:00:00",
+          "courts": [
+            "7",
+            "10",
+            "12"
+          ],
+          "totalRegistered": 1,
+          "questions": [],
+          "registrants": [
+            "Sue M."
+          ]
+        }
+      ]
+    },
+    "2301953": {
+      "eventId": "2301953",
+      "title": "Rise and Grind Drill/Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-31T07:00:00",
+          "endTime": "2026-12-31T09:00:00",
+          "courts": [
+            "7",
+            "10",
+            "12"
+          ],
+          "totalRegistered": 1,
+          "questions": [],
+          "registrants": [
+            "Sue M."
+          ]
+        }
+      ]
+    },
+    "2301956": {
+      "eventId": "2301956",
+      "title": "Lunch Break Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-31T11:00:00",
+          "endTime": "2026-12-31T13:30:00",
+          "courts": [
+            "7",
+            "10",
+            "12"
+          ],
+          "totalRegistered": 2,
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 2,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 2,
+                  "percentage": 100.0,
+                  "players": [
+                    "Antonio S.",
+                    "Rafa S."
+                  ]
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                }
+              ]
+            }
+          ],
+          "registrants": [
+            "Antonio S.",
+            "Rafa S."
+          ]
+        }
+      ]
+    },
+    "2301947": {
+      "eventId": "2301947",
+      "title": "3.25-3.75 Gated Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-30T19:30:00",
+          "endTime": "2026-12-30T21:30:00",
+          "courts": [
+            "7",
+            "8",
+            "11"
+          ],
+          "totalRegistered": 3,
+          "questions": [],
+          "registrants": [
+            "Alex I.",
+            "Melody E.",
+            "Steve L."
+          ]
+        }
+      ]
+    },
+    "2301933": {
+      "eventId": "2301933",
+      "title": "3.25-3.75 Gated Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-30T17:30:00",
+          "endTime": "2026-12-30T19:30:00",
+          "courts": [
+            "8",
+            "10",
+            "11",
+            "12"
+          ],
+          "totalRegistered": 3,
+          "questions": [],
+          "registrants": [
+            "Guillermo E.",
+            "Melody E.",
+            "Patrick T."
+          ]
+        }
+      ]
+    },
+    "2302616": {
+      "eventId": "2302616",
+      "title": "3.75-4.25 Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-30T19:30:00",
+          "endTime": "2026-12-30T21:30:00",
+          "courts": [
+            "1",
+            "2",
+            "4"
+          ],
+          "totalRegistered": 1,
+          "questions": [],
+          "registrants": [
+            "Guillermo E."
+          ]
+        }
+      ]
+    },
+    "2301838": {
+      "eventId": "2301838",
+      "title": "3.25+ Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-29T17:30:00",
+          "endTime": "2026-12-29T19:30:00",
+          "courts": [
+            "3",
+            "6"
+          ],
+          "totalRegistered": 1,
+          "questions": [],
+          "registrants": [
+            "Christopher G."
+          ]
+        }
+      ]
+    },
+    "2301961": {
+      "eventId": "2301961",
+      "title": "Afternoon Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-31T16:00:00",
+          "endTime": "2026-12-31T18:00:00",
+          "courts": [
+            "7",
+            "8",
+            "10",
+            "12"
+          ],
+          "totalRegistered": 1,
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 1,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 1,
+                  "percentage": 100.0,
+                  "players": [
+                    "Jonwei H."
+                  ]
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                }
+              ]
+            }
+          ],
+          "registrants": [
+            "Jonwei H."
+          ]
+        }
+      ]
+    },
     "2303885": {
       "eventId": "2303885",
       "title": "Afternoon Open Play",
@@ -1818,60 +1855,57 @@
         }
       ]
     },
-    "2302795": {
-      "eventId": "2302795",
-      "title": "3.25+ Open Play",
+    "2348499": {
+      "eventId": "2348499",
+      "title": "4.0+ Open Play",
       "sessions": [
         {
-          "startTime": "2026-12-27T09:00:00",
-          "endTime": "2026-12-27T11:00:00",
+          "startTime": "2026-12-29T17:30:00",
+          "endTime": "2026-12-29T19:30:00",
           "courts": [
-            "7",
-            "8",
-            "10"
-          ],
-          "totalRegistered": 6,
-          "questions": [],
-          "registrants": [
-            "Earl J S.",
-            "Earl S.",
-            "Kate S.",
-            "Lori K.",
-            "Rachel A.",
-            "Tiffany L."
-          ]
-        }
-      ]
-    },
-    "2348179": {
-      "eventId": "2348179",
-      "title": "Hosts/Guests",
-      "sessions": [
-        {
-          "startTime": "2026-12-26T09:00:00",
-          "endTime": "2026-12-26T17:00:00",
-          "courts": [
-            "Hosts/Guests"
-          ],
-          "totalRegistered": 3,
-          "questions": [],
-          "registrants": [
-            "Nelson C.",
-            "Wendy X.",
-            "Winnie Z."
-          ]
-        },
-        {
-          "startTime": "2026-12-27T09:00:00",
-          "endTime": "2026-12-27T17:00:00",
-          "courts": [
-            "Hosts/Guests"
+            "12"
           ],
           "totalRegistered": 2,
           "questions": [],
           "registrants": [
-            "Nelson C.",
-            "Wendy X."
+            "Peter F.",
+            "Wright L."
+          ]
+        }
+      ]
+    },
+    "2401596": {
+      "eventId": "2401596",
+      "title": "Open Play 4.5+",
+      "sessions": [
+        {
+          "startTime": "2026-12-28T19:30:00",
+          "endTime": "2026-12-28T22:00:00",
+          "courts": [
+            "4"
+          ],
+          "totalRegistered": 1,
+          "questions": [],
+          "registrants": [
+            "Ghulam M."
+          ]
+        }
+      ]
+    },
+    "2308933": {
+      "eventId": "2308933",
+      "title": "Drilling Workshop w/ Coach Wally (3.5+)",
+      "sessions": [
+        {
+          "startTime": "2026-12-26T14:00:00",
+          "endTime": "2026-12-26T15:00:00",
+          "courts": [
+            "7"
+          ],
+          "totalRegistered": 1,
+          "questions": [],
+          "registrants": [
+            "Trysh S."
           ]
         }
       ]
@@ -1897,39 +1931,59 @@
         }
       ]
     },
-    "2348499": {
-      "eventId": "2348499",
-      "title": "4.0+ Open Play",
+    "2368532": {
+      "eventId": "2368532",
+      "title": "Open Play",
       "sessions": [
         {
-          "startTime": "2026-12-29T17:30:00",
-          "endTime": "2026-12-29T19:30:00",
+          "startTime": "2026-12-27T15:30:00",
+          "endTime": "2026-12-27T18:00:00",
           "courts": [
+            "1",
+            "2",
+            "7",
+            "8",
+            "10",
+            "11",
             "12"
           ],
-          "totalRegistered": 2,
-          "questions": [],
-          "registrants": [
-            "Peter F.",
-            "Wright L."
-          ]
-        }
-      ]
-    },
-    "2357847": {
-      "eventId": "2357847",
-      "title": "3.5-4.0 Gated Open Play",
-      "sessions": [
-        {
-          "startTime": "2026-12-26T09:00:00",
-          "endTime": "2026-12-26T11:00:00",
-          "courts": [
-            "1"
-          ],
           "totalRegistered": 1,
-          "questions": [],
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 1,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 1,
+                  "percentage": 100.0,
+                  "players": [
+                    "Francis A."
+                  ]
+                }
+              ]
+            }
+          ],
           "registrants": [
-            "Nikki M."
+            "Francis A."
           ]
         }
       ]
@@ -1990,6 +2044,68 @@
           ],
           "registrants": [
             "Kosei H."
+          ]
+        }
+      ]
+    },
+    "2302805": {
+      "eventId": "2302805",
+      "title": "Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-27T18:00:00",
+          "endTime": "2026-12-27T20:30:00",
+          "courts": [
+            "4",
+            "5",
+            "6"
+          ],
+          "totalRegistered": 5,
+          "questions": [
+            {
+              "question": "Selected Playing Levels",
+              "totalResponses": 5,
+              "choices": [
+                {
+                  "choice": "Advanced Beginner",
+                  "count": 2,
+                  "percentage": 40.0,
+                  "players": [
+                    "Mikey W.",
+                    "Sora H."
+                  ]
+                },
+                {
+                  "choice": "Intermediate",
+                  "count": 3,
+                  "percentage": 60.0,
+                  "players": [
+                    "Michael L.",
+                    "Taylor L.",
+                    "Tim F."
+                  ]
+                },
+                {
+                  "choice": "High Intermediate",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                },
+                {
+                  "choice": "Advanced",
+                  "count": 0,
+                  "percentage": 0.0,
+                  "players": []
+                }
+              ]
+            }
+          ],
+          "registrants": [
+            "Michael L.",
+            "Mikey W.",
+            "Sora H.",
+            "Taylor L.",
+            "Tim F."
           ]
         }
       ]
@@ -2140,6 +2256,103 @@
           "questions": [],
           "registrants": [
             "Wright L."
+          ]
+        }
+      ]
+    },
+    "2302777": {
+      "eventId": "2302777",
+      "title": "3.5-4.0 Gated Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-26T11:00:00",
+          "endTime": "2026-12-26T13:00:00",
+          "courts": [
+            "1",
+            "4",
+            "5"
+          ],
+          "totalRegistered": 15,
+          "questions": [],
+          "registrants": [
+            "Aaron L.",
+            "Andrew C.",
+            "Anthony K.",
+            "Eric P.",
+            "Ghulam M.",
+            "Guillermo E.",
+            "Jimmy J.",
+            "Joshua C.",
+            "Julian B.",
+            "Karl H.",
+            "Kimberly C.",
+            "Kris S.",
+            "Matthew T.",
+            "Nicholas B.",
+            "Nikki M."
+          ]
+        }
+      ]
+    },
+    "2302775": {
+      "eventId": "2302775",
+      "title": "3.25+ Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-26T09:00:00",
+          "endTime": "2026-12-26T11:00:00",
+          "courts": [
+            "7",
+            "8",
+            "10"
+          ],
+          "totalRegistered": 2,
+          "questions": [],
+          "registrants": [
+            "Enrico B.",
+            "Simon M."
+          ]
+        }
+      ]
+    },
+    "2302780": {
+      "eventId": "2302780",
+      "title": "3.25+ Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-26T11:00:00",
+          "endTime": "2026-12-26T13:00:00",
+          "courts": [
+            "7",
+            "8",
+            "10"
+          ],
+          "totalRegistered": 5,
+          "questions": [],
+          "registrants": [
+            "George K.",
+            "Jack F.",
+            "Melody E.",
+            "Steven A.",
+            "William T."
+          ]
+        }
+      ]
+    },
+    "2357847": {
+      "eventId": "2357847",
+      "title": "3.5-4.0 Gated Open Play",
+      "sessions": [
+        {
+          "startTime": "2026-12-26T09:00:00",
+          "endTime": "2026-12-26T11:00:00",
+          "courts": [
+            "1"
+          ],
+          "totalRegistered": 1,
+          "questions": [],
+          "registrants": [
+            "Nikki M."
           ]
         }
       ]
